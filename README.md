@@ -125,14 +125,30 @@ Chart-image export is intentionally omitted; the PDF includes printable vector c
 ```text
 app.py                         Streamlit entry point and page registry
 pages/                         Streamlit route wrappers
-marketiq/pages/                 Ten modular view renderers
+web/                            Vercel-ready React/Vite browser application
+web/src/                        Browser-side data, calculations, views and exports
+web/package.json                Frontend dependencies and build/test scripts
+web/tests/                      Frontend calculation and render smoke tests
+marketiq/pages/                 Ten modular Streamlit view renderers
 marketiq/components/            Theme, navigation, KPI, chart and table components
 marketiq/services/              Loading, cleaning, calculations, math, insights and PDF services
 data/sample_dataset.csv         Synthetic demo data only
 assets/fonts/                   Bundled PDF font and license
-requirements.txt                Runtime dependencies
-tests/                          Service and Streamlit smoke tests
+requirements.txt                Python/Streamlit runtime dependencies
+tests/                          Streamlit service and page smoke tests
 ```
+
+## Vercel-compatible web build
+
+The `web/` directory contains a Vercel-compatible React/Vite version of MarketIQ. It runs its analytics in the browser and does not require a server API, database, or environment variables. The original Python/Streamlit app remains at the repository root for local use and Streamlit-compatible hosting; Vercel must build from `web/`, not the repository root (the root `app.py` is a Streamlit script, not a Vercel Python function).
+
+```bash
+npm --prefix web ci
+npm --prefix web test
+npm --prefix web run build
+```
+
+For Vercel, set the project root directory to **`web`** and use the Vite framework. `web/vercel.json` declares the build command and output directory. Uploaded data stays in the visitor's browser memory and is not sent to a MarketIQ backend.
 
 ## Privacy, scope and limitations
 
