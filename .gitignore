@@ -16,3 +16,7 @@ __pycache__/
 *.xls
 *.tmp
 .DS_Store
+
+# Vite frontend build artifacts
+node_modules/
+web/dist/
