@@ -1,0 +1,18 @@
+# Python environments and bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Streamlit secrets and local configuration overrides
+.streamlit/secrets.toml
+
+# Local exports / scratch data
+*.pdf
+*.xlsx
+*.xls
+*.tmp
+.DS_Store
