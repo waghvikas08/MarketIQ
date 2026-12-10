@@ -1,0 +1,1262 @@
+Order ID,Order Date,Customer ID,Product Name,Category,Quantity,Unit Price,Discount Rate,City,Region,Payment Method
+ORD-2025-000001,2025-01-21,CUST-062,USB-C Dock,Electronics,1,6990,0.05,Ahmedabad,Gujarat,Credit card
+ORD-2025-000002,2025-01-03,CUST-162,Canvas Tote,Apparel,3,790,0.1,Chennai,Tamil Nadu,Wallet
+ORD-2025-000002,2025-01-03,CUST-162,Linen Bedding Set,Home & Living,1,8990,0.0,Chennai,Tamil Nadu,Wallet
+ORD-2025-000003,2025-01-19,CUST-132,Performance Sneakers,Apparel,1,6490,0.0,Ahmedabad,Gujarat,UPI
+ORD-2025-000004,2025-01-17,CUST-007,Aluminium Laptop Stand,Accessories,2,2790,0.1,Mumbai,Maharashtra,UPI
+ORD-2025-000004,2025-01-17,CUST-007,Everyday Backpack,Accessories,2,3290,0.05,Mumbai,Maharashtra,UPI
+ORD-2025-000005,2025-01-15,CUST-039,Travel Organizer,Accessories,4,1490,0.05,Pune,Maharashtra,UPI
+ORD-2025-000006,2025-01-08,CUST-108,Daily SPF 50,Beauty,1,890,0.15,Hyderabad,Telangana,Credit card
+ORD-2025-000007,2025-01-22,CUST-082,Daily SPF 50,Beauty,3,890,0.2,Chennai,Tamil Nadu,Credit card
+ORD-2025-000007,2025-01-22,CUST-082,Linen Bedding Set,Home & Living,1,8990,0.0,Chennai,Tamil Nadu,Credit card
+ORD-2025-000007,2025-01-22,CUST-082,AeroBook Pro,Electronics,1,84990,0.1,Chennai,Tamil Nadu,Credit card
+ORD-2025-000008,2025-01-29,CUST-097,Noise-Cancel Earbuds,Electronics,1,4990,0.0,Bengaluru,Karnataka,Net banking
+ORD-2025-000008,2025-01-29,CUST-097,Daily SPF 50,Beauty,1,890,0.1,Bengaluru,Karnataka,Net banking
+ORD-2025-000009,2025-01-15,CUST-066,Mechanical Keyboard,Electronics,1,5490,0.1,Ahmedabad,Gujarat,Wallet
+ORD-2025-000009,2025-01-15,CUST-066,Wellness Journal,Stationery,2,590,0.1,Ahmedabad,Gujarat,Wallet
+ORD-2025-000010,2025-01-08,CUST-163,Everyday Backpack,Accessories,1,3290,0.0,Delhi,Delhi,Credit card
+ORD-2025-000010,2025-01-08,CUST-163,Noise-Cancel Earbuds,Electronics,1,4990,10,Delhi,Delhi,Credit card
+ORD-2025-000011,2025-01-28,CUST-050,Portable SSD 1TB,Electronics,1,8990,0.1,Ahmedabad,Gujarat,UPI
+ORD-2025-000011,2025-01-28,CUST-050,Pour-Over Coffee Set,Home & Living,5,3790,0.0,Ahmedabad,Gujarat,UPI
+ORD-2025-000012,2025-01-19,CUST-161,Hydration Serum,Beauty,1,1490,0.0,Mumbai,Maharashtra,UPI
+ORD-2025-000012,2025-01-19,CUST-161,Classic Crew Tee,Apparel,1,990,0.0,Mumbai,Maharashtra,UPI
+ORD-2025-000013,2025-01-26,CUST-148,Everyday Backpack,Accessories,3,3290,0.05,Bengaluru,Karnataka,UPI
+ORD-2025-000014,2025-01-28,CUST-020,AeroBook Pro,Electronics,4,84990,0.0,Ahmedabad,Gujarat,Credit card
+ORD-2025-000014,2025-01-28,CUST-020,Cotton Overshirt,Apparel,1,2490,0.0,Ahmedabad,Gujarat,Credit card
+ORD-2025-000015,2025-01-16,CUST-112,Everyday Backpack,Accessories,1,3290,0.0,Hyderabad,Telangana,UPI
+ORD-2025-000015,2025-01-16,CUST-112,Performance Sneakers,Apparel,1,6490,0.1,Hyderabad,Telangana,UPI
+ORD-2025-000015,2025-01-16,CUST-112,Linen Bedding Set,Home & Living,3,8990,0.05,Hyderabad,Telangana,UPI
+ORD-2025-000016,2025-01-23,CUST-037,Ceramic Mug Set,Home & Living,3,1290,0.05,Mumbai,Maharashtra,Wallet
+ORD-2025-000017,2025-01-08,CUST-134,Aluminium Laptop Stand,Accessories,1,2790,0.0,Chennai,Tamil Nadu,UPI
+ORD-2025-000018,2025-01-03,CUST-016,Classic Crew Tee,Apparel,1,990,0.0,Delhi,Delhi,Net banking
+ORD-2025-000019,2025-01-04,CUST-047,Ceramic Mug Set,Home & Living,1,1290,0.1,Delhi,Delhi,UPI
+ORD-2025-000020,2025-01-15,CUST-134,Travel Organizer,Accessories,5,1490,0.0,Ahmedabad,Gujarat,Credit card
+ORD-2025-000020,2025-01-15,CUST-134,Classic Crew Tee,Apparel,2,990,0.15,Ahmedabad,Gujarat,Credit card
+ORD-2025-000021,2025-01-12,CUST-088,AeroBook Pro,Electronics,1,84990,0.1,Bengaluru,Karnataka,UPI
+ORD-2025-000022,2025-01-21,CUST-011,Pour-Over Coffee Set,Home & Living,2,3790,15%,Mumbai,Maharashtra,UPI
+ORD-2025-000022,2025-01-21,CUST-011,Noise-Cancel Earbuds,Electronics,2,4990,0.0,Mumbai,Maharashtra,UPI
+ORD-2025-000023,2025-01-02,CUST-047,Precision Pen Set,Stationery,4,490,0.1,Mumbai,Maharashtra,UPI
+ORD-2025-000024,2025-01-28,CUST-013,Gentle Cleanser,Beauty,1,690,0.05,Mumbai,Maharashtra,Debit card
+ORD-2025-000025,2025-01-14,CUST-052,Pulse Wireless Headphones,Electronics,5,7990,0.1,Bengaluru,Karnataka,Credit card
+ORD-2025-000026,2025-01-17,CUST-129,Performance Sneakers,Apparel,2,6490,0.0,Chennai,Tamil Nadu,Wallet
+ORD-2025-000027,2025-01-12,CUST-117,Precision Pen Set,Stationery,1,490,0.0,Pune,Maharashtra,Debit card
+ORD-2025-000028,2025-01-19,CUST-140,Ceramic Mug Set,Home & Living,1,1290,0.0,Pune,Maharashtra,UPI
+ORD-2025-000028,2025-01-19,CUST-140,USB-C Dock,Electronics,3,6990,0.0,Pune,Maharashtra,UPI
+ORD-2025-000029,2025-01-02,CUST-104,Wireless Mouse,Accessories,1,1890,0.0,Ahmedabad,Gujarat,UPI
+ORD-2025-000030,2025-01-07,CUST-107,Wellness Journal,Stationery,1,590,0.05,Mumbai,Maharashtra,UPI
+ORD-2025-000030,2025-01-07,CUST-107,Planner 2026,Stationery,4,790,0.0,Mumbai,Maharashtra,UPI
+ORD-2025-000031,2025-01-14,CUST-090,Daily SPF 50,Beauty,3,890,0.05,Hyderabad,Telangana,UPI
+ORD-2025-000032,2025-01-02,CUST-142,Mechanical Keyboard,Electronics,2,5490,0.0,Bengaluru,Karnataka,UPI
+ORD-2025-000033,2025-01-29,CUST-117,4K Smart Monitor,Electronics,1,26990,0.2,Hyderabad,Telangana,Net banking
+ORD-2025-000033,2025-01-29,CUST-117,Linen Bedding Set,Home & Living,4,8990,0.0,Hyderabad,Telangana,Net banking
+ORD-2025-000034,2025-01-18,CUST-025,Pulse Wireless Headphones,Electronics,1,7990,0.05,Mumbai,Maharashtra,Net banking
+ORD-2025-000034,2025-01-18,CUST-025,Noise-Cancel Earbuds,Electronics,2,4990,,Mumbai,Maharashtra,Net banking
+ORD-2025-000035,2025-01-14,CUST-047,Daily SPF 50,Beauty,4,890,0.0,Chennai,Tamil Nadu,Credit card
+ORD-2025-000035,2025-01-14,CUST-047,Hydration Serum,Beauty,5,1490,0.2,Chennai,Tamil Nadu,Credit card
+ORD-2025-000036,2025-01-02,CUST-118,Performance Sneakers,Apparel,3,6490,0.0,Bengaluru,Karnataka,UPI
+ORD-2025-000037,2025-01-21,CUST-124,Hydration Serum,Beauty,4,1490,0.05,Hyderabad,Telangana,Credit card
+ORD-2025-000037,2025-01-21,CUST-124,4K Smart Monitor,Electronics,2,26990,0.0,Hyderabad,Telangana,Credit card
+ORD-2025-000038,2025-01-29,CUST-164,Travel Organizer,Accessories,1,1490,0.05,Hyderabad,Telangana,Net banking
+ORD-2025-000038,2025-01-29,CUST-164,AeroBook 14,Electronics,1,58990,0.1,Hyderabad,Telangana,Net banking
+ORD-2025-000039,2025-01-31,CUST-147,Ceramic Mug Set,Home & Living,3,1290,0.0,Hyderabad,Telangana,Credit card
+ORD-2025-000039,2025-01-31,CUST-147,USB-C Dock,Electronics,1,6990,0.0,Hyderabad,Telangana,Credit card
+ORD-2025-000040,2025-01-31,CUST-028,AeroBook Pro,Electronics,3,84990,0.0,Ahmedabad,Gujarat,UPI
+ORD-2025-000040,2025-01-31,CUST-028,Gentle Cleanser,Beauty,3,690,0.05,Ahmedabad,Gujarat,UPI
+ORD-2025-000041,2025-01-09,CUST-134,Planner 2026,Stationery,2,790,0.1,Ahmedabad,Gujarat,UPI
+ORD-2025-000041,2025-01-09,CUST-134,4K Smart Monitor,Electronics,2,26990,0.15,Ahmedabad,Gujarat,UPI
+ORD-2025-000041,2025-01-09,CUST-134,AeroBook Pro,Electronics,1,84990,0.1,Ahmedabad,Gujarat,UPI
+ORD-2025-000042,2025-01-29,CUST-128,Mechanical Keyboard,Electronics,2,5490,0.05,Mumbai,Maharashtra,Wallet
+ORD-2025-000042,2025-01-29,CUST-128,Desk Lamp,Home & Living,1,3290,0.0,Mumbai,Maharashtra,Wallet
+ORD-2025-000043,2025-02-05,CUST-165,Linen Bedding Set,Home & Living,1,8990,0.15,Delhi,Delhi,UPI
+ORD-2025-000044,2025-02-06,CUST-050,Pulse Wireless Headphones,Electronics,4,7990,0.0,Chennai,Tamil Nadu,Credit card
+ORD-2025-000044,2025-02-06,CUST-050,Wellness Journal,Stationery,1,590,0.1,Chennai,Tamil Nadu,Credit card
+ORD-2025-000044,2025-02-06,CUST-050,Pour-Over Coffee Set,Home & Living,2,3790,0.15,Chennai,Tamil Nadu,Credit card
+ORD-2025-000045,2025-02-17,CUST-005,Portable SSD 1TB,Electronics,2,8990,0.05,Bengaluru,Karnataka,Debit card
+ORD-2025-000046,2025-02-09,CUST-132,Everyday Backpack,Accessories,1,3290,0.1,Pune,Maharashtra,Debit card
+ORD-2025-000046,2025-02-09,CUST-132,Daily SPF 50,Beauty,3,890,0.05,Pune,Maharashtra,Debit card
+ORD-2025-000047,2025-02-13,CUST-170,Desk Lamp,Home & Living,1,3290,0.0,Pune,Maharashtra,Debit card
+ORD-2025-000047,2025-02-13,CUST-170,Daily SPF 50,Beauty,1,890,0.0,Pune,Maharashtra,Debit card
+ORD-2025-000048,2025-02-21,CUST-033,Cotton Overshirt,Apparel,2,2490,0.0,Pune,Maharashtra,UPI
+ORD-2025-000048,2025-02-21,CUST-033,Precision Pen Set,Stationery,1,490,0.15,Pune,Maharashtra,UPI
+ORD-2025-000049,2025-02-07,CUST-070,Daily SPF 50,Beauty,5,890,0.0,Delhi,Delhi,Cash on delivery
+ORD-2025-000050,2025-02-19,CUST-055,Planner 2026,Stationery,4,790,0.05,Ahmedabad,Gujarat,UPI
+ORD-2025-000050,2025-02-19,CUST-055,Aluminium Laptop Stand,Accessories,1,2790,0.05,Ahmedabad,Gujarat,UPI
+ORD-2025-000051,2025-02-09,CUST-022,Hydration Serum,Beauty,1,1490,0.2,Hyderabad,Telangana,Net banking
+ORD-2025-000051,2025-02-09,,Desk Lamp,Home & Living,2,3290,0.0,Hyderabad,Telangana,Net banking
+ORD-2025-000052,2025-02-07,CUST-176,Canvas Tote,Apparel,1,790,0.1,Kolkata,West Bengal,UPI
+ORD-2025-000053,2025-02-04,CUST-025,Portable SSD 1TB,Electronics,1,8990,0.1,Ahmedabad,Gujarat,UPI
+ORD-2025-000054,2025-02-12,CUST-170,Everyday Backpack,Accessories,2,3290,0.05,Kolkata,West Bengal,Debit card
+ORD-2025-000055,2025-02-23,CUST-075,Performance Sneakers,Apparel,2,6490,0.05,Kolkata,West Bengal,UPI
+ORD-2025-000056,2025-02-18,CUST-114,Everyday Backpack,Accessories,3,3290,0.0,Chennai,Tamil Nadu,UPI
+ORD-2025-000057,2025-02-04,CUST-120,Everyday Backpack,Accessories,3,3290,0.1,Hyderabad,Telangana,Debit card
+ORD-2025-000058,2025-02-11,CUST-116,Precision Pen Set,Stationery,2,490,0.0,Hyderabad,Telangana,Net banking
+ORD-2025-000058,2025-02-11,CUST-116,Hydration Serum,Beauty,3,1490,0.1,Hyderabad,Telangana,Net banking
+ORD-2025-000059,2025-02-22,CUST-044,Ceramic Mug Set,Home & Living,1,1290,0.0,Hyderabad,Telangana,Wallet
+ORD-2025-000059,2025-02-22,CUST-044,Wellness Journal,Stationery,2,590,0.0,Hyderabad,Telangana,Wallet
+ORD-2025-000060,2025-02-21,CUST-002,USB-C Dock,Electronics,1,6990,0.0,Bengaluru,Karnataka,Debit card
+ORD-2025-000060,2025-02-21,CUST-002,Travel Organizer,Accessories,1,1490,0.05,Bengaluru,Karnataka,Debit card
+ORD-2025-000060,2025-02-21,CUST-002,AeroBook 14,Electronics,1,58990,0.0,Bengaluru,Karnataka,Debit card
+ORD-2025-000061,2025-02-24,CUST-007,Classic Crew Tee,Apparel,1,990,0.1,Bengaluru,Karnataka,Debit card
+ORD-2025-000062,2025-02-19,CUST-068,Pulse Wireless Headphones,Electronics,1,7990,0.05,Bengaluru,Karnataka,Wallet
+ORD-2025-000063,2025-02-22,CUST-084,AeroBook Pro,Electronics,2,84990,0.15,Mumbai,Maharashtra,UPI
+ORD-2025-000064,2025-02-23,CUST-027,Classic Crew Tee,Apparel,1,990,0.05,Mumbai,Maharashtra,Debit card
+ORD-2025-000065,2025-02-03,CUST-180,Travel Organizer,Accessories,1,1490,0.0,Hyderabad,Telangana,Debit card
+ORD-2025-000066,2025-02-18,CUST-019,Canvas Tote,Apparel,3,790,0.2,Chennai,Tamil Nadu,Credit card
+ORD-2025-000067,2025-02-06,CUST-045,Pulse Wireless Headphones,Electronics,1,7990,0.0,Pune,Maharashtra,Net banking
+ORD-2025-000067,2025-02-06,CUST-045,Wireless Mouse,Accessories,2,1890,0.05,Pune,Maharashtra,Net banking
+ORD-2025-000067,2025-02-06,CUST-045,Pour-Over Coffee Set,Home & Living,2,3790,0.0,Pune,Maharashtra,Net banking
+ORD-2025-000068,2025-02-13,CUST-059,Pulse Wireless Headphones,Electronics,3,7990,0.0,Delhi,Delhi,Net banking
+ORD-2025-000069,2025-02-09,CUST-082,Daily SPF 50,Beauty,1,890,0.0,Chennai,Tamil Nadu,Debit card
+ORD-2025-000069,2025-02-09,CUST-082,Canvas Tote,Apparel,1,790,0.1,Chennai,Tamil Nadu,Debit card
+ORD-2025-000070,2025-02-13,CUST-158,4K Smart Monitor,Electronics,4,26990,0.2,Mumbai,Maharashtra,UPI
+ORD-2025-000070,2025-02-13,CUST-158,Hydration Serum,Beauty,1,1490,0.05,Mumbai,Maharashtra,UPI
+ORD-2025-000071,2025-02-28,CUST-088,Pour-Over Coffee Set,Home & Living,1,3790,0.15,Pune,Maharashtra,UPI
+ORD-2025-000072,2025-02-10,CUST-043,4K Smart Monitor,Electronics,1,26990,0.0,Pune,Maharashtra,UPI
+ORD-2025-000072,2025-02-10,CUST-043,Wireless Mouse,Accessories,2,1890,0.15,Pune,Maharashtra,UPI
+ORD-2025-000073,2025-02-28,CUST-136,USB-C Dock,Electronics,1,6990,0.1,Ahmedabad,Gujarat,UPI
+ORD-2025-000073,2025-02-28,CUST-136,Linen Bedding Set,Home & Living,1,8990,0.15,Ahmedabad,Gujarat,UPI
+ORD-2025-000074,2025-02-05,CUST-059,Gentle Cleanser,Beauty,1,690,0.1,Pune,Maharashtra,Cash on delivery
+ORD-2025-000074,2025-02-05,CUST-059,Portable SSD 1TB,Electronics,1,8990,0.0,Pune,Maharashtra,Cash on delivery
+ORD-2025-000075,2025-02-25,CUST-050,Mechanical Keyboard,Electronics,2,5490,0.0,Pune,Maharashtra,Wallet
+ORD-2025-000076,2025-02-19,CUST-027,Classic Crew Tee,Apparel,4,990,0.0,Mumbai,Maharashtra,Credit card
+ORD-2025-000076,2025-02-19,CUST-027,Planner 2026,Stationery,2,790,0.0,Mumbai,Maharashtra,Credit card
+ORD-2025-000077,2025-02-08,CUST-080,Precision Pen Set,Stationery,1,490,,Hyderabad,Telangana,Credit card
+ORD-2025-000078,2025-02-22,CUST-117,Portable SSD 1TB,Electronics,5,8990,0.0,Mumbai,Maharashtra,UPI
+ORD-2025-000079,2025-02-25,CUST-178,Performance Sneakers,Apparel,1,6490,0.05,Mumbai,Maharashtra,Net banking
+ORD-2025-000080,2025-02-18,CUST-137,Everyday Backpack,Accessories,1,3290,0.2,Delhi,Delhi,Cash on delivery
+ORD-2025-000081,2025-02-12,CUST-122,AeroBook 14,Electronics,3,58990,0.1,Chennai,Tamil Nadu,UPI
+ORD-2025-000082,2025-02-26,CUST-166,Wellness Journal,Stationery,2,590,0.15,Chennai,Tamil Nadu,Debit card
+ORD-2025-000083,2025-02-22,CUST-033,Linen Bedding Set,Home & Living,2,8990,0.2,Ahmedabad,Gujarat,Net banking
+ORD-2025-000083,2025-02-22,CUST-033,Cotton Overshirt,Apparel,1,2490,0.05,Ahmedabad,Gujarat,Net banking
+ORD-2025-000083,2025-02-22,CUST-033,Performance Sneakers,Apparel,2,6490,0.0,Ahmedabad,Gujarat,Net banking
+ORD-2025-000084,2025-02-05,CUST-178,Classic Crew Tee,Apparel,2,990,0.15,Hyderabad,Telangana,Credit card
+ORD-2025-000084,2025-02-05,CUST-178,Canvas Tote,Apparel,4,790,0.15,Hyderabad,Telangana,Credit card
+ORD-2025-000085,2025-02-14,CUST-083,Mechanical Keyboard,Electronics,1,5490,0.15,Delhi,Delhi,Wallet
+ORD-2025-000085,2025-02-14,CUST-083,Classic Crew Tee,Apparel,2,990,0.1,Delhi,Delhi,Wallet
+ORD-2025-000086,2025-03-11,CUST-133,Ceramic Mug Set,Home & Living,1,1290,0.0,Kolkata,West Bengal,Credit card
+ORD-2025-000087,2025-03-05,CUST-173,Canvas Tote,Apparel,1,790,0.1,Mumbai,Maharashtra,Credit card
+ORD-2025-000088,2025-03-10,CUST-094,AeroBook 14,Electronics,2,58990,0.05,Bengaluru,Karnataka,Credit card
+ORD-2025-000088,2025-03-10,CUST-094,AeroBook Pro,Electronics,2,84990,0.0,Bengaluru,Karnataka,Credit card
+ORD-2025-000088,2025-03-10,CUST-094,Noise-Cancel Earbuds,Electronics,3,4990,0.1,Bengaluru,Karnataka,Credit card
+ORD-2025-000089,2025-03-20,CUST-119,Travel Organizer,Accessories,2,1490,0.0,Chennai,Tamil Nadu,Credit card
+ORD-2025-000089,2025-03-20,CUST-119,Mechanical Keyboard,Electronics,3,5490,0.05,Chennai,Tamil Nadu,Credit card
+ORD-2025-000090,2025-03-01,CUST-076,Hydration Serum,Beauty,4,1490,0.0,Bengaluru,Karnataka,Credit card
+ORD-2025-000090,2025-03-01,CUST-076,Planner 2026,Stationery,1,790,0.05,Bengaluru,Karnataka,Credit card
+ORD-2025-000090,2025-03-01,CUST-076,Everyday Backpack,Accessories,1,3290,0.1,Bengaluru,Karnataka,Credit card
+ORD-2025-000091,2025-03-01,CUST-154,Wellness Journal,Stationery,1,590,0.05,Chennai,Tamil Nadu,Cash on delivery
+ORD-2025-000091,2025-03-01,CUST-154,Precision Pen Set,Stationery,4,490,0.05,Chennai,Tamil Nadu,Cash on delivery
+ORD-2025-000092,2025-03-17,CUST-096,Cotton Overshirt,Apparel,5,2490,0.0,Mumbai,Maharashtra,Credit card
+ORD-2025-000092,2025-03-17,CUST-096,Aluminium Laptop Stand,Accessories,2,2790,0.0,Mumbai,Maharashtra,Credit card
+ORD-2025-000093,2025-03-14,CUST-090,Pour-Over Coffee Set,Home & Living,2,3790,0.0,Pune,Maharashtra,Net banking
+ORD-2025-000093,2025-03-14,CUST-090,Noise-Cancel Earbuds,Electronics,1,4990,0.05,Pune,Maharashtra,Net banking
+ORD-2025-000094,2025-03-12,CUST-162,Canvas Tote,Apparel,1,790,0.15,Kolkata,West Bengal,Debit card
+ORD-2025-000095,2025-03-14,CUST-017,Aluminium Laptop Stand,Accessories,3,2790,0.05,Delhi,Delhi,Cash on delivery
+ORD-2025-000095,2025-03-14,CUST-017,USB-C Dock,Electronics,2,6990,0.0,Delhi,Delhi,Cash on delivery
+ORD-2025-000096,2025-03-19,CUST-168,Hydration Serum,Beauty,1,1490,0.0,Mumbai,Maharashtra,Cash on delivery
+ORD-2025-000096,2025-03-19,CUST-168,AeroBook Pro,Electronics,3,84990,0.1,Mumbai,Maharashtra,Cash on delivery
+ORD-2025-000097,2025-03-07,CUST-012,Wellness Journal,Stationery,2,590,0.0,Delhi,Delhi,UPI
+ORD-2025-000097,2025-03-07,CUST-012,Portable SSD 1TB,Electronics,2,8990,0.1,Delhi,Delhi,UPI
+ORD-2025-000097,2025-03-07,CUST-012,Ceramic Mug Set,Home & Living,1,1290,0.1,Delhi,Delhi,UPI
+ORD-2025-000098,2025-03-22,CUST-174,Travel Organizer,Accessories,4,1490,0.15,Kolkata,West Bengal,Credit card
+ORD-2025-000098,2025-03-22,CUST-174,Linen Bedding Set,Home & Living,3,8990,0.0,Kolkata,West Bengal,Credit card
+ORD-2025-000099,2025-03-13,CUST-108,Gentle Cleanser,Beauty,1,690,0.1,Bengaluru,Karnataka,Credit card
+ORD-2025-000099,2025-03-13,CUST-108,Travel Organizer,Accessories,1,1490,0.0,Bengaluru,Karnataka,Credit card
+ORD-2025-000100,2025-03-18,CUST-006,Classic Crew Tee,Apparel,3,990,0.1,Hyderabad,Telangana,UPI
+ORD-2025-000100,2025-03-18,CUST-006,Wireless Mouse,Accessories,4,1890,0.1,Hyderabad,Telangana,UPI
+ORD-2025-000101,2025-03-24,CUST-107,Wellness Journal,Stationery,2,590,0.1,Delhi,Delhi,Credit card
+ORD-2025-000102,2025-03-11,CUST-108,Portable SSD 1TB,Electronics,3,8990,0.0,Mumbai,Maharashtra,Debit card
+ORD-2025-000103,2025-03-04,CUST-037,Everyday Backpack,Accessories,2,3290,0.0,Chennai,Tamil Nadu,Cash on delivery
+ORD-2025-000104,2025-03-11,CUST-118,Everyday Backpack,Accessories,2,3290,0.05,Mumbai,Maharashtra,Credit card
+ORD-2025-000105,2025-03-17,CUST-123,Pour-Over Coffee Set,Home & Living,1,3790,0.1,Delhi,Delhi,Cash on delivery
+ORD-2025-000105,2025-03-17,CUST-123,4K Smart Monitor,Electronics,1,26990,0.05,Delhi,Delhi,Cash on delivery
+ORD-2025-000106,2025-03-25,CUST-050,AeroBook Pro,Electronics,1,84990,0.1,Mumbai,Maharashtra,Net banking
+ORD-2025-000107,2025-03-27,CUST-155,AeroBook Pro,Electronics,1,84990,0.05,Kolkata,West Bengal,UPI
+ORD-2025-000107,2025-03-27,CUST-155,Pour-Over Coffee Set,Home & Living,1,3790,0.05,Kolkata,West Bengal,UPI
+ORD-2025-000108,2025-03-01,CUST-061,Noise-Cancel Earbuds,Electronics,1,4990,0.1,Delhi,Delhi,Debit card
+ORD-2025-000108,2025-03-01,CUST-061,Classic Crew Tee,Apparel,2,990,0.0,Delhi,Delhi,Debit card
+ORD-2025-000109,2025-03-27,CUST-027,Wireless Mouse,Accessories,1,1890,0.0,Chennai,Tamil Nadu,UPI
+ORD-2025-000110,2025-03-29,CUST-030,Canvas Tote,Apparel,1,790,0.0,Bengaluru,Karnataka,UPI
+ORD-2025-000111,2025-03-24,CUST-088,Gentle Cleanser,Beauty,2,690,0.1,,,Debit card
+ORD-2025-000111,2025-03-24,CUST-088,Planner 2026,Stationery,4,790,0.15,Chennai,Tamil Nadu,Debit card
+ORD-2025-000112,2025-03-16,CUST-038,Pulse Wireless Headphones,Electronics,3,7990,0.05,Hyderabad,Telangana,Wallet
+ORD-2025-000112,2025-03-16,CUST-038,Noise-Cancel Earbuds,Electronics,1,4990,0.15,Hyderabad,Telangana,Wallet
+ORD-2025-000113,2025-03-25,CUST-056,Mechanical Keyboard,Electronics,2,5490,0.05,Kolkata,West Bengal,UPI
+ORD-2025-000114,2025-03-18,CUST-047,Precision Pen Set,Stationery,1,490,0.1,Pune,Maharashtra,UPI
+ORD-2025-000115,2025-03-18,CUST-097,Mechanical Keyboard,Electronics,2,5490,0.0,Delhi,Delhi,UPI
+ORD-2025-000115,2025-03-18,CUST-097,Pulse Wireless Headphones,Electronics,1,7990,0.05,Delhi,Delhi,UPI
+ORD-2025-000116,2025-03-30,CUST-101,Performance Sneakers,Apparel,1,6490,0.0,Hyderabad,Telangana,Net banking
+ORD-2025-000116,2025-03-30,CUST-101,Noise-Cancel Earbuds,Electronics,2,4990,0.05,Hyderabad,Telangana,Net banking
+ORD-2025-000116,2025-03-30,CUST-101,Portable SSD 1TB,Electronics,2,8990,0.0,Hyderabad,Telangana,Net banking
+ORD-2025-000117,2025-03-16,CUST-180,Ceramic Mug Set,Home & Living,1,1290,0.1,Mumbai,Maharashtra,UPI
+ORD-2025-000118,2025-03-02,CUST-087,Cotton Overshirt,Apparel,4,2490,0.1,Mumbai,Maharashtra,Wallet
+ORD-2025-000119,2025-03-20,CUST-160,Canvas Tote,Apparel,1,790,0.0,Chennai,Tamil Nadu,Credit card
+ORD-2025-000119,2025-03-20,CUST-160,Wireless Mouse,Accessories,1,1890,0.05,Chennai,Tamil Nadu,Credit card
+ORD-2025-000120,2025-03-17,CUST-033,Canvas Tote,Apparel,3,790,0.05,Kolkata,West Bengal,Net banking
+ORD-2025-000121,2025-03-01,CUST-161,Linen Bedding Set,Home & Living,1,8990,0.05,Ahmedabad,Gujarat,Debit card
+ORD-2025-000122,2025-03-23,CUST-119,Planner 2026,Stationery,3,790,0.0,Pune,Maharashtra,UPI
+ORD-2025-000122,2025-03-23,CUST-119,AeroBook Pro,Electronics,2,84990,0.05,Pune,Maharashtra,UPI
+ORD-2025-000123,2025-03-24,CUST-030,4K Smart Monitor,Electronics,3,26990,0.1,Kolkata,West Bengal,Debit card
+ORD-2025-000123,2025-03-24,CUST-030,Daily SPF 50,Beauty,2,890,0.2,Kolkata,West Bengal,Debit card
+ORD-2025-000123,2025-03-24,CUST-030,Wellness Journal,Stationery,2,590,0.1,Kolkata,West Bengal,Debit card
+ORD-2025-000124,2025-03-23,CUST-019,4K Smart Monitor,Electronics,4,26990,0.05,Bengaluru,Karnataka,Cash on delivery
+ORD-2025-000124,2025-03-23,CUST-019,Canvas Tote,Apparel,1,790,0.05,Bengaluru,Karnataka,Cash on delivery
+ORD-2025-000125,2025-03-30,CUST-178,Wellness Journal,Stationery,2,590,0.0,Bengaluru,Karnataka,Debit card
+ORD-2025-000126,2025-03-28,CUST-040,Everyday Backpack,Accessories,3,3290,0.05,Bengaluru,Karnataka,Credit card
+ORD-2025-000127,2025-03-26,CUST-033,AeroBook Pro,Electronics,2,84990,0.15,Chennai,Tamil Nadu,UPI
+ORD-2025-000127,2025-03-26,CUST-033,Everyday Backpack,Accessories,4,3290,,Chennai,Tamil Nadu,UPI
+ORD-2025-000128,2025-03-23,CUST-135,Planner 2026,Stationery,3,790,0.0,Chennai,Tamil Nadu,UPI
+ORD-2025-000129,2025-04-10,CUST-110,Precision Pen Set,Stationery,1,490,0.1,Hyderabad,Telangana,UPI
+ORD-2025-000130,2025-04-14,CUST-054,Everyday Backpack,Accessories,1,3290,0.1,Kolkata,West Bengal,UPI
+ORD-2025-000130,2025-04-14,CUST-054,Pour-Over Coffee Set,Home & Living,1,3790,0.0,Kolkata,West Bengal,UPI
+ORD-2025-000130,2025-04-14,CUST-054,Aluminium Laptop Stand,Accessories,2,2790,0.05,Kolkata,West Bengal,UPI
+ORD-2025-000131,2025-04-19,CUST-088,Linen Bedding Set,Home & Living,4,8990,0.05,Kolkata,West Bengal,Credit card
+ORD-2025-000132,2025-04-13,CUST-046,AeroBook Pro,Electronics,2,84990,0.1,Bengaluru,Karnataka,UPI
+ORD-2025-000133,2025-04-05,CUST-177,Precision Pen Set,Stationery,1,490,0.0,Mumbai,Maharashtra,UPI
+ORD-2025-000133,2025-04-05,CUST-177,Linen Bedding Set,Home & Living,3,8990,0.05,Mumbai,Maharashtra,UPI
+ORD-2025-000134,2025-04-21,CUST-051,USB-C Dock,Electronics,1,6990,0.0,Delhi,Delhi,UPI
+ORD-2025-000134,2025-04-21,CUST-051,AeroBook 14,Electronics,1,58990,0.1,Delhi,Delhi,UPI
+ORD-2025-000135,2025-04-14,CUST-101,AeroBook 14,Electronics,3,58990,0.15,Hyderabad,Telangana,Net banking
+ORD-2025-000136,2025-04-22,CUST-067,Hydration Serum,Beauty,3,1490,0.15,Kolkata,West Bengal,UPI
+ORD-2025-000136,2025-04-22,CUST-067,Pour-Over Coffee Set,Home & Living,1,3790,0.0,Kolkata,West Bengal,UPI
+ORD-2025-000137,2025-04-07,CUST-080,Noise-Cancel Earbuds,Electronics,4,4990,0.1,Mumbai,Maharashtra,UPI
+ORD-2025-000137,2025-04-07,CUST-080,Classic Crew Tee,Apparel,1,990,0.1,Mumbai,Maharashtra,UPI
+ORD-2025-000138,2025-04-16,CUST-025,Pour-Over Coffee Set,Home & Living,4,3790,0.1,Delhi,Delhi,Credit card
+ORD-2025-000138,2025-04-16,CUST-025,Aluminium Laptop Stand,Accessories,1,2790,0.05,Delhi,Delhi,Credit card
+ORD-2025-000139,2025-04-08,CUST-158,Wellness Journal,Stationery,4,590,0.0,Mumbai,Maharashtra,UPI
+ORD-2025-000139,2025-04-08,CUST-158,Canvas Tote,Apparel,1,790,0.0,Mumbai,Maharashtra,UPI
+ORD-2025-000140,2025-04-30,CUST-039,Mechanical Keyboard,Electronics,1,5490,0.0,Mumbai,Maharashtra,Debit card
+ORD-2025-000141,2025-04-18,CUST-097,AeroBook Pro,Electronics,2,84990,0.0,Ahmedabad,Gujarat,UPI
+ORD-2025-000141,2025-04-18,CUST-097,Mechanical Keyboard,Electronics,2,5490,0.05,Ahmedabad,Gujarat,UPI
+ORD-2025-000142,2025-04-04,CUST-110,Everyday Backpack,Accessories,1,3290,0.0,Pune,Maharashtra,UPI
+ORD-2025-000143,2025-04-15,CUST-044,4K Smart Monitor,Electronics,1,26990,0.05,Mumbai,Maharashtra,Debit card
+ORD-2025-000144,2025-04-05,CUST-176,AeroBook Pro,Electronics,3,84990,0.0,Mumbai,Maharashtra,UPI
+ORD-2025-000144,2025-04-05,CUST-176,Daily SPF 50,Beauty,3,890,0.0,Mumbai,Maharashtra,UPI
+ORD-2025-000145,2025-04-15,CUST-003,AeroBook Pro,Electronics,1,84990,0.15,Pune,Maharashtra,Credit card
+ORD-2025-000146,2025-04-05,CUST-082,Portable SSD 1TB,Electronics,4,8990,0.1,Bengaluru,Karnataka,Cash on delivery
+ORD-2025-000146,2025-04-05,CUST-082,AeroBook 14,Electronics,1,58990,0.0,Bengaluru,Karnataka,Cash on delivery
+ORD-2025-000146,2025-04-05,CUST-082,Everyday Backpack,Accessories,1,3290,0.05,Bengaluru,Karnataka,Cash on delivery
+ORD-2025-000147,2025-04-05,CUST-170,Pour-Over Coffee Set,Home & Living,1,3790,0.0,Bengaluru,Karnataka,UPI
+ORD-2025-000147,2025-04-05,CUST-170,Mechanical Keyboard,Electronics,1,5490,0.2,Bengaluru,Karnataka,UPI
+ORD-2025-000148,2025-04-09,CUST-040,Linen Bedding Set,Home & Living,1,8990,0.0,Bengaluru,Karnataka,Cash on delivery
+ORD-2025-000148,2025-04-09,CUST-040,Wellness Journal,Stationery,3,590,0.2,Bengaluru,Karnataka,Cash on delivery
+ORD-2025-000148,2025-04-09,CUST-040,AeroBook 14,Electronics,3,58990,0.1,Bengaluru,Karnataka,Cash on delivery
+ORD-2025-000149,2025-04-04,CUST-057,USB-C Dock,Electronics,4,6990,0.05,Ahmedabad,Gujarat,Cash on delivery
+ORD-2025-000150,2025-04-13,CUST-029,4K Smart Monitor,Electronics,2,26990,0.1,Kolkata,West Bengal,Debit card
+ORD-2025-000150,2025-04-13,CUST-029,Canvas Tote,Apparel,1,790,0.0,Kolkata,West Bengal,Debit card
+ORD-2025-000150,2025-04-13,CUST-029,Noise-Cancel Earbuds,Electronics,1,4990,0.0,Kolkata,West Bengal,Debit card
+ORD-2025-000151,2025-04-24,CUST-025,Travel Organizer,Accessories,1,1490,0.05,Delhi,Delhi,UPI
+ORD-2025-000152,2025-04-28,CUST-107,Noise-Cancel Earbuds,Electronics,1,4990,0.05,Delhi,Delhi,Debit card
+ORD-2025-000153,2025-04-04,CUST-116,Travel Organizer,Accessories,1,1490,0.05,Hyderabad,Telangana,Credit card
+ORD-2025-000153,2025-04-04,CUST-116,Canvas Tote,Apparel,1,790,0.15,Hyderabad,Telangana,Credit card
+ORD-2025-000154,2025-04-21,CUST-019,Wellness Journal,Stationery,1,590,0.0,Hyderabad,Telangana,UPI
+ORD-2025-000155,2025-04-15,CUST-146,Hydration Serum,Beauty,1,1490,0.05,Kolkata,West Bengal,Debit card
+ORD-2025-000155,2025-04-15,CUST-146,Pulse Wireless Headphones,Electronics,2,7990,0.0,Kolkata,West Bengal,Debit card
+ORD-2025-000156,2025-04-02,CUST-094,Pour-Over Coffee Set,Home & Living,1,3790,0.0,Ahmedabad,Gujarat,Cash on delivery
+ORD-2025-000157,2025-04-22,CUST-094,Ceramic Mug Set,Home & Living,4,1290,0.0,Kolkata,West Bengal,Credit card
+ORD-2025-000157,2025-04-22,CUST-094,Planner 2026,Stationery,2,790,0.1,Kolkata,West Bengal,Credit card
+ORD-2025-000157,2025-04-22,CUST-094,Portable SSD 1TB,Electronics,4,8990,0.05,Kolkata,West Bengal,Credit card
+ORD-2025-000158,2025-04-30,CUST-144,Aluminium Laptop Stand,Accessories,1,2790,0.0,Chennai,Tamil Nadu,Net banking
+ORD-2025-000159,2025-04-08,CUST-065,4K Smart Monitor,Electronics,2,26990,0.0,Mumbai,Maharashtra,UPI
+ORD-2025-000159,2025-04-08,CUST-065,Portable SSD 1TB,Electronics,1,8990,0.0,Mumbai,Maharashtra,UPI
+ORD-2025-000160,2025-04-17,CUST-132,4K Smart Monitor,Electronics,4,26990,0.2,Delhi,Delhi,UPI
+ORD-2025-000160,2025-04-17,CUST-132,Travel Organizer,Accessories,2,1490,0.05,Delhi,Delhi,UPI
+ORD-2025-000160,2025-04-17,CUST-132,AeroBook Pro,Electronics,1,84990,0.0,Delhi,Delhi,UPI
+ORD-2025-000161,2025-04-11,CUST-072,AeroBook Pro,Electronics,2,84990,0.1,Mumbai,Maharashtra,Credit card
+ORD-2025-000161,2025-04-11,CUST-072,USB-C Dock,Electronics,2,6990,0.0,Mumbai,Maharashtra,Credit card
+ORD-2025-000162,2025-04-13,CUST-081,Hydration Serum,Beauty,2,1490,0.05,Mumbai,Maharashtra,Debit card
+ORD-2025-000162,2025-04-13,CUST-081,Daily SPF 50,Beauty,1,890,0.0,Mumbai,Maharashtra,Debit card
+ORD-2025-000163,2025-04-24,CUST-125,AeroBook Pro,Electronics,3,84990,0.05,Delhi,Delhi,Net banking
+ORD-2025-000163,2025-04-24,CUST-125,Travel Organizer,Accessories,1,1490,0.05,Delhi,Delhi,Net banking
+ORD-2025-000164,2025-04-09,CUST-145,Everyday Backpack,Accessories,2,3290,0.0,Delhi,Delhi,UPI
+ORD-2025-000165,2025-04-11,CUST-120,Desk Lamp,Home & Living,5,3290,0.1,Kolkata,West Bengal,Credit card
+ORD-2025-000165,2025-04-11,CUST-120,Canvas Tote,Apparel,3,790,0.1,Kolkata,West Bengal,Credit card
+ORD-2025-000166,2025-04-18,CUST-074,Cotton Overshirt,Apparel,4,2490,0.15,Ahmedabad,Gujarat,Debit card
+ORD-2025-000167,2025-04-11,CUST-036,Noise-Cancel Earbuds,Electronics,2,4990,0.05,Delhi,Delhi,UPI
+ORD-2025-000167,2025-04-11,CUST-036,Canvas Tote,Apparel,1,790,0.05,Delhi,Delhi,UPI
+ORD-2025-000168,2025-04-27,CUST-125,Desk Lamp,Home & Living,3,3290,0.15,Ahmedabad,Gujarat,Net banking
+ORD-2025-000169,2025-04-29,CUST-044,Classic Crew Tee,Apparel,1,990,0.05,Ahmedabad,Gujarat,UPI
+ORD-2025-000169,2025-04-29,CUST-044,4K Smart Monitor,Electronics,2,26990,0.05,Ahmedabad,Gujarat,UPI
+ORD-2025-000170,2025-04-11,CUST-143,Planner 2026,Stationery,3,790,0.1,Ahmedabad,Gujarat,UPI
+ORD-2025-000171,2025-04-08,CUST-046,Pour-Over Coffee Set,Home & Living,3,3790,0.0,Ahmedabad,Gujarat,Net banking
+ORD-2025-000171,2025-04-08,CUST-046,Linen Bedding Set,Home & Living,3,8990,0.15,Ahmedabad,Gujarat,Net banking
+ORD-2025-000172,2025-05-31,CUST-027,Mechanical Keyboard,Electronics,2,5490,0.0,Mumbai,Maharashtra,UPI
+ORD-2025-000173,2025-05-12,CUST-019,Mechanical Keyboard,Electronics,2,5490,0.05,Kolkata,West Bengal,Credit card
+ORD-2025-000174,2025-05-19,CUST-130,Wellness Journal,Stationery,2,590,0.1,Delhi,Delhi,UPI
+ORD-2025-000174,2025-05-19,CUST-130,Ceramic Mug Set,Home & Living,4,1290,0.1,Delhi,Delhi,UPI
+ORD-2025-000175,2025-05-22,CUST-133,4K Smart Monitor,Electronics,2,26990,0.05,Chennai,Tamil Nadu,Net banking
+ORD-2025-000176,2025-05-16,CUST-166,Pour-Over Coffee Set,Home & Living,2,3790,0.0,Pune,Maharashtra,Debit card
+ORD-2025-000176,2025-05-16,CUST-166,Classic Crew Tee,Apparel,4,990,0.05,Pune,Maharashtra,Debit card
+ORD-2025-000177,2025-05-11,CUST-053,USB-C Dock,Electronics,1,6990,0.1,Delhi,Delhi,UPI
+ORD-2025-000178,2025-05-17,CUST-166,Pour-Over Coffee Set,Home & Living,2,3790,0.05,Ahmedabad,Gujarat,Cash on delivery
+ORD-2025-000179,2025-05-05,CUST-023,Linen Bedding Set,Home & Living,2,8990,0.0,Kolkata,West Bengal,Net banking
+ORD-2025-000179,2025-05-05,CUST-023,Classic Crew Tee,Apparel,1,990,0.0,Kolkata,West Bengal,Net banking
+ORD-2025-000180,2025-05-14,CUST-032,Precision Pen Set,Stationery,3,490,0.0,Ahmedabad,Gujarat,Debit card
+ORD-2025-000181,2025-05-11,CUST-111,Mechanical Keyboard,Electronics,2,5490,0.1,Mumbai,Maharashtra,Wallet
+ORD-2025-000181,2025-05-11,CUST-111,4K Smart Monitor,Electronics,1,26990,0.2,Mumbai,Maharashtra,Wallet
+ORD-2025-000182,2025-05-14,CUST-028,Aluminium Laptop Stand,Accessories,4,2790,0.05,Bengaluru,Karnataka,Wallet
+ORD-2025-000183,2025-05-04,CUST-085,Classic Crew Tee,Apparel,1,990,0.15,Chennai,Tamil Nadu,Debit card
+ORD-2025-000184,2025-05-13,CUST-157,USB-C Dock,Electronics,2,6990,0.05,Ahmedabad,Gujarat,Wallet
+ORD-2025-000184,2025-05-13,CUST-157,Mechanical Keyboard,Electronics,2,5490,0.1,Ahmedabad,Gujarat,Wallet
+ORD-2025-000185,2025-05-28,CUST-002,Classic Crew Tee,Apparel,3,990,0.15,Kolkata,West Bengal,Credit card
+ORD-2025-000185,2025-05-28,CUST-002,Wireless Mouse,Accessories,3,1890,0.1,Kolkata,West Bengal,Credit card
+ORD-2025-000186,2025-05-13,CUST-144,Pulse Wireless Headphones,Electronics,2,7990,0.0,Hyderabad,Telangana,Credit card
+ORD-2025-000187,2025-05-21,CUST-110,Daily SPF 50,Beauty,1,890,0.0,Kolkata,West Bengal,Debit card
+ORD-2025-000188,2025-05-21,CUST-159,Travel Organizer,Accessories,1,1490,0.15,Bengaluru,Karnataka,UPI
+ORD-2025-000188,2025-05-21,CUST-159,Mechanical Keyboard,Electronics,2,5490,0.05,Bengaluru,Karnataka,UPI
+ORD-2025-000188,2025-05-21,CUST-159,AeroBook Pro,Electronics,1,84990,0.0,Bengaluru,Karnataka,UPI
+ORD-2025-000189,2025-05-31,CUST-060,Wireless Mouse,Accessories,2,1890,0.05,Pune,Maharashtra,UPI
+ORD-2025-000190,2025-05-13,CUST-047,Ceramic Mug Set,Home & Living,1,1290,0.05,Kolkata,West Bengal,UPI
+ORD-2025-000190,2025-05-13,CUST-047,Mechanical Keyboard,Electronics,1,5490,0.15,Kolkata,West Bengal,UPI
+ORD-2025-000191,2025-05-05,CUST-064,Travel Organizer,Accessories,1,1490,0.05,Mumbai,Maharashtra,UPI
+ORD-2025-000191,2025-05-05,CUST-064,Everyday Backpack,Accessories,3,3290,0.0,Mumbai,Maharashtra,UPI
+ORD-2025-000192,2025-05-13,CUST-157,USB-C Dock,Electronics,3,6990,0.2,Kolkata,West Bengal,Wallet
+ORD-2025-000193,2025-05-22,CUST-017,Portable SSD 1TB,Electronics,1,8990,0.1,Ahmedabad,Gujarat,Net banking
+ORD-2025-000193,2025-05-22,CUST-017,Ceramic Mug Set,Home & Living,3,1290,0.2,Ahmedabad,Gujarat,Net banking
+ORD-2025-000194,2025-05-26,CUST-167,Daily SPF 50,Beauty,2,890,0.0,Ahmedabad,Gujarat,Credit card
+ORD-2025-000195,2025-05-26,CUST-072,AeroBook 14,Electronics,1,58990,0.1,Kolkata,West Bengal,Net banking
+ORD-2025-000196,2025-05-15,CUST-092,AeroBook 14,Electronics,1,58990,0.1,Delhi,Delhi,UPI
+ORD-2025-000197,2025-05-14,CUST-014,Classic Crew Tee,Apparel,1,990,0.0,Delhi,Delhi,Credit card
+ORD-2025-000198,2025-05-04,CUST-157,Noise-Cancel Earbuds,Electronics,3,4990,0.05,Pune,Maharashtra,Credit card
+ORD-2025-000199,2025-05-25,CUST-178,Portable SSD 1TB,Electronics,4,8990,0.0,Hyderabad,Telangana,Net banking
+ORD-2025-000200,2025-05-30,CUST-154,Everyday Backpack,Accessories,3,3290,0.1,Hyderabad,Telangana,Wallet
+ORD-2025-000201,2025-05-21,CUST-109,Mechanical Keyboard,Electronics,2,5490,0.0,Hyderabad,Telangana,Wallet
+ORD-2025-000202,2025-05-08,CUST-110,AeroBook 14,Electronics,2,58990,0.1,Mumbai,Maharashtra,Credit card
+ORD-2025-000203,2025-05-18,CUST-160,Travel Organizer,Accessories,3,1490,0.0,Hyderabad,Telangana,Cash on delivery
+ORD-2025-000203,2025-05-18,CUST-160,Precision Pen Set,Stationery,1,490,0.05,Hyderabad,Telangana,Cash on delivery
+ORD-2025-000203,2025-05-18,CUST-160,Desk Lamp,Home & Living,2,3290,0.05,Hyderabad,Telangana,Cash on delivery
+ORD-2025-000204,2025-05-27,CUST-100,Desk Lamp,Home & Living,2,3290,0.1,Delhi,Delhi,Wallet
+ORD-2025-000204,2025-05-27,CUST-100,Aluminium Laptop Stand,Accessories,4,2790,0.0,Delhi,Delhi,Wallet
+ORD-2025-000205,2025-05-29,CUST-021,Canvas Tote,Apparel,5,790,0.0,Ahmedabad,Gujarat,UPI
+ORD-2025-000206,2025-05-17,CUST-090,USB-C Dock,Electronics,1,6990,0.0,Pune,Maharashtra,Net banking
+ORD-2025-000207,2025-05-30,CUST-139,AeroBook 14,Electronics,1,58990,0.05,Bengaluru,Karnataka,Credit card
+ORD-2025-000208,2025-05-17,CUST-113,Precision Pen Set,Stationery,1,490,0.0,Delhi,Delhi,Debit card
+ORD-2025-000209,2025-05-16,CUST-017,AeroBook Pro,Electronics,1,84990,0.05,Delhi,Delhi,Net banking
+ORD-2025-000209,2025-05-16,CUST-017,USB-C Dock,Electronics,3,6990,0.0,Delhi,Delhi,Net banking
+ORD-2025-000210,2025-05-12,CUST-119,Travel Organizer,Accessories,2,1490,0.15,Ahmedabad,Gujarat,Wallet
+ORD-2025-000210,2025-05-12,CUST-119,Ceramic Mug Set,Home & Living,2,1290,0.0,Ahmedabad,Gujarat,Wallet
+ORD-2025-000211,2025-05-26,CUST-069,Everyday Backpack,Accessories,4,3290,0.0,Bengaluru,Karnataka,Net banking
+ORD-2025-000212,2025-05-04,CUST-131,Hydration Serum,Beauty,4,1490,0.0,Hyderabad,Telangana,UPI
+ORD-2025-000213,2025-05-09,CUST-108,Wireless Mouse,Accessories,1,1890,0.05,Ahmedabad,Gujarat,Debit card
+ORD-2025-000214,2025-05-23,CUST-148,Linen Bedding Set,Home & Living,1,8990,0.0,Kolkata,West Bengal,UPI
+ORD-2025-000214,2025-05-23,CUST-148,Travel Organizer,Accessories,1,1490,0.0,Kolkata,West Bengal,UPI
+ORD-2025-000214,2025-05-23,CUST-148,Pour-Over Coffee Set,Home & Living,2,3790,0.0,Kolkata,West Bengal,UPI
+ORD-2025-000215,2025-06-18,CUST-082,Ceramic Mug Set,Home & Living,1,1290,0.2,Ahmedabad,Gujarat,Wallet
+ORD-2025-000216,2025-06-28,CUST-151,Gentle Cleanser,Beauty,1,690,0.1,Chennai,Tamil Nadu,Credit card
+ORD-2025-000216,2025-06-28,CUST-151,Desk Lamp,Home & Living,3,3290,0.15,Chennai,Tamil Nadu,Credit card
+ORD-2025-000217,2025-06-29,CUST-014,AeroBook Pro,Electronics,1,84990,0.05,Chennai,Tamil Nadu,Credit card
+ORD-2025-000218,2025-06-22,CUST-070,Classic Crew Tee,Apparel,2,990,,Bengaluru,Karnataka,UPI
+ORD-2025-000219,2025-06-14,CUST-036,Hydration Serum,Beauty,1,1490,0.1,Hyderabad,Telangana,UPI
+ORD-2025-000220,2025-06-06,CUST-081,Noise-Cancel Earbuds,Electronics,1,4990,0.05,Delhi,Delhi,Credit card
+ORD-2025-000221,2025-06-10,CUST-060,USB-C Dock,Electronics,4,6990,0.0,Chennai,Tamil Nadu,Net banking
+ORD-2025-000221,2025-06-10,CUST-060,Portable SSD 1TB,Electronics,4,8990,0.0,Chennai,Tamil Nadu,Net banking
+ORD-2025-000221,2025-06-10,CUST-060,Pour-Over Coffee Set,Home & Living,2,3790,0.05,Chennai,Tamil Nadu,Net banking
+ORD-2025-000222,2025-06-22,CUST-002,Wireless Mouse,Accessories,1,1890,0.05,Ahmedabad,Gujarat,Cash on delivery
+ORD-2025-000223,2025-06-24,CUST-094,Performance Sneakers,Apparel,5,6490,0.2,Kolkata,West Bengal,Credit card
+ORD-2025-000224,2025-06-06,CUST-041,Hydration Serum,Beauty,2,1490,0.1,Kolkata,West Bengal,Debit card
+ORD-2025-000224,2025-06-06,CUST-041,Precision Pen Set,Stationery,3,490,0.0,Kolkata,West Bengal,Debit card
+ORD-2025-000225,2025-06-26,CUST-028,Classic Crew Tee,Apparel,1,990,0.1,Ahmedabad,Gujarat,Debit card
+ORD-2025-000225,2025-06-26,CUST-028,Pulse Wireless Headphones,Electronics,3,7990,0.0,Ahmedabad,Gujarat,Debit card
+ORD-2025-000226,2025-06-23,CUST-131,Pulse Wireless Headphones,Electronics,2,7990,0.0,Hyderabad,Telangana,Debit card
+ORD-2025-000227,2025-06-05,CUST-138,Daily SPF 50,Beauty,1,890,0.1,Delhi,Delhi,Credit card
+ORD-2025-000227,2025-06-05,CUST-138,Performance Sneakers,Apparel,1,6490,0.0,Delhi,Delhi,Credit card
+ORD-2025-000227,2025-06-05,CUST-138,Cotton Overshirt,Apparel,3,2490,0.0,Delhi,Delhi,Credit card
+ORD-2025-000228,2025-06-17,CUST-120,Portable SSD 1TB,Electronics,1,8990,0.1,Delhi,Delhi,Net banking
+ORD-2025-000228,2025-06-17,CUST-120,Planner 2026,Stationery,1,790,0.0,Delhi,Delhi,Net banking
+ORD-2025-000229,2025-06-03,CUST-148,Gentle Cleanser,Beauty,2,690,0.05,Pune,Maharashtra,UPI
+ORD-2025-000229,2025-06-03,CUST-148,4K Smart Monitor,Electronics,1,26990,0.0,Pune,Maharashtra,UPI
+ORD-2025-000229,2025-06-03,CUST-148,Everyday Backpack,Accessories,1,3290,0.0,Pune,Maharashtra,UPI
+ORD-2025-000230,2025-06-10,CUST-169,Linen Bedding Set,Home & Living,4,8990,0.05,Ahmedabad,Gujarat,Debit card
+ORD-2025-000231,2025-06-04,CUST-100,Portable SSD 1TB,Electronics,4,8990,0.0,Chennai,Tamil Nadu,UPI
+ORD-2025-000232,2025-06-24,CUST-034,AeroBook Pro,Electronics,2,84990,0.15,Bengaluru,Karnataka,Cash on delivery
+ORD-2025-000232,2025-06-24,CUST-034,Wireless Mouse,Accessories,4,1890,0.05,Bengaluru,Karnataka,Cash on delivery
+ORD-2025-000233,2025-06-27,CUST-168,Gentle Cleanser,Beauty,2,690,0.0,Mumbai,Maharashtra,UPI
+ORD-2025-000234,2025-06-20,CUST-163,Travel Organizer,Accessories,4,1490,0.0,Bengaluru,Karnataka,UPI
+ORD-2025-000235,2025-06-30,CUST-007,Ceramic Mug Set,Home & Living,2,1290,0.0,Delhi,Delhi,UPI
+ORD-2025-000235,2025-06-30,CUST-007,Travel Organizer,Accessories,1,1490,0.05,Delhi,Delhi,UPI
+ORD-2025-000236,2025-06-03,CUST-036,Performance Sneakers,Apparel,4,6490,0.2,Ahmedabad,Gujarat,Debit card
+ORD-2025-000237,2025-06-02,CUST-091,Pour-Over Coffee Set,Home & Living,1,3790,0.1,Kolkata,West Bengal,Cash on delivery
+ORD-2025-000237,2025-06-02,CUST-091,Daily SPF 50,Beauty,1,890,0.15,Kolkata,West Bengal,Cash on delivery
+ORD-2025-000238,2025-06-10,CUST-016,Planner 2026,Stationery,3,790,0.1,Ahmedabad,Gujarat,Credit card
+ORD-2025-000238,2025-06-10,CUST-016,Pour-Over Coffee Set,Home & Living,2,3790,0.2,Ahmedabad,Gujarat,Credit card
+ORD-2025-000239,2025-06-16,CUST-045,Portable SSD 1TB,Electronics,1,8990,0.05,Delhi,Delhi,Cash on delivery
+ORD-2025-000239,2025-06-16,CUST-045,4K Smart Monitor,Electronics,3,26990,0.0,Delhi,Delhi,Cash on delivery
+ORD-2025-000240,2025-06-22,CUST-034,Everyday Backpack,Accessories,3,3290,0.1,Kolkata,West Bengal,Credit card
+ORD-2025-000240,2025-06-22,CUST-034,USB-C Dock,Electronics,4,6990,0.1,Kolkata,West Bengal,Credit card
+ORD-2025-000240,2025-06-22,CUST-034,Noise-Cancel Earbuds,Electronics,1,4990,0.1,Kolkata,West Bengal,Credit card
+ORD-2025-000241,2025-06-03,CUST-019,Canvas Tote,Apparel,3,790,0.1,Mumbai,Maharashtra,Credit card
+ORD-2025-000242,2025-06-07,CUST-044,Wireless Mouse,Accessories,1,1890,0.0,Mumbai,Maharashtra,Debit card
+ORD-2025-000242,2025-06-07,CUST-044,Performance Sneakers,Apparel,2,6490,0.1,Mumbai,Maharashtra,Debit card
+ORD-2025-000243,2025-06-27,CUST-104,Classic Crew Tee,Apparel,4,990,0.0,Hyderabad,Telangana,Credit card
+ORD-2025-000244,2025-06-01,CUST-032,Ceramic Mug Set,Home & Living,5,1290,0.0,Chennai,Tamil Nadu,Wallet
+ORD-2025-000245,2025-06-16,CUST-083,Mechanical Keyboard,Electronics,3,5490,0.05,Pune,Maharashtra,Net banking
+ORD-2025-000245,2025-06-16,CUST-083,Cotton Overshirt,Apparel,4,2490,0.0,Pune,Maharashtra,Net banking
+ORD-2025-000246,2025-06-23,CUST-062,AeroBook 14,Electronics,1,58990,0.05,Hyderabad,Telangana,Cash on delivery
+ORD-2025-000247,2025-06-19,CUST-071,Pour-Over Coffee Set,Home & Living,1,3790,0.15,Bengaluru,Karnataka,Credit card
+ORD-2025-000247,2025-06-19,CUST-071,Cotton Overshirt,Apparel,4,2490,0.05,Bengaluru,Karnataka,Credit card
+ORD-2025-000248,2025-06-11,CUST-148,Planner 2026,Stationery,2,790,0.05,Mumbai,Maharashtra,Wallet
+ORD-2025-000249,2025-06-21,CUST-106,USB-C Dock,Electronics,2,6990,0.0,Bengaluru,Karnataka,UPI
+ORD-2025-000249,2025-06-21,CUST-106,Precision Pen Set,Stationery,2,490,0.0,Bengaluru,Karnataka,UPI
+ORD-2025-000250,2025-06-25,CUST-132,AeroBook Pro,Electronics,1,84990,0.0,Ahmedabad,Gujarat,Net banking
+ORD-2025-000251,2025-06-22,CUST-164,Wireless Mouse,Accessories,1,1890,0.0,Chennai,Tamil Nadu,Credit card
+ORD-2025-000252,2025-06-17,CUST-131,Daily SPF 50,Beauty,4,890,0.05,Chennai,Tamil Nadu,UPI
+ORD-2025-000252,2025-06-17,CUST-131,Ceramic Mug Set,Home & Living,4,1290,0.0,Chennai,Tamil Nadu,UPI
+ORD-2025-000253,2025-06-26,CUST-073,AeroBook Pro,Electronics,1,84990,0.15,Pune,Maharashtra,Cash on delivery
+ORD-2025-000254,2025-06-14,CUST-172,Pour-Over Coffee Set,Home & Living,1,3790,0.0,Chennai,Tamil Nadu,Credit card
+ORD-2025-000254,2025-06-14,CUST-172,Cotton Overshirt,Apparel,5,2490,0.2,Chennai,Tamil Nadu,Credit card
+ORD-2025-000255,2025-06-01,CUST-049,Linen Bedding Set,Home & Living,5,8990,0.05,Chennai,Tamil Nadu,Credit card
+ORD-2025-000256,2025-06-19,CUST-062,Pour-Over Coffee Set,Home & Living,1,3790,0.0,Kolkata,West Bengal,Net banking
+ORD-2025-000256,2025-06-19,CUST-062,Precision Pen Set,Stationery,1,490,0.05,Kolkata,West Bengal,Net banking
+ORD-2025-000257,2025-06-28,CUST-170,Planner 2026,Stationery,2,790,0.05,Pune,Maharashtra,UPI
+ORD-2025-000258,2025-07-30,CUST-173,AeroBook 14,Electronics,1,58990,0.05,Hyderabad,Telangana,Credit card
+ORD-2025-000259,2025-07-17,CUST-020,Aluminium Laptop Stand,Accessories,2,2790,0.0,Chennai,Tamil Nadu,Net banking
+ORD-2025-000259,2025-07-17,CUST-020,Precision Pen Set,Stationery,1,490,0.05,Chennai,Tamil Nadu,Net banking
+ORD-2025-000260,2025-07-15,CUST-177,Desk Lamp,Home & Living,1,3290,0.05,Hyderabad,Telangana,Net banking
+ORD-2025-000260,2025-07-15,CUST-177,Mechanical Keyboard,Electronics,1,5490,0.0,Hyderabad,Telangana,Net banking
+ORD-2025-000261,2025-07-06,CUST-010,USB-C Dock,Electronics,2,6990,0.1,Kolkata,West Bengal,Cash on delivery
+ORD-2025-000262,2025-07-09,CUST-146,Everyday Backpack,Accessories,5,3290,0.15,Bengaluru,Karnataka,UPI
+ORD-2025-000263,2025-07-13,CUST-085,Desk Lamp,Home & Living,2,3290,0.1,Pune,Maharashtra,UPI
+ORD-2025-000264,2025-07-23,CUST-133,Noise-Cancel Earbuds,Electronics,2,4990,0.1,Delhi,Delhi,Debit card
+ORD-2025-000264,2025-07-23,CUST-133,Wellness Journal,Stationery,1,590,0.05,Delhi,Delhi,Debit card
+ORD-2025-000265,2025-07-21,CUST-037,Mechanical Keyboard,Electronics,4,5490,0.05,Chennai,Tamil Nadu,Credit card
+ORD-2025-000265,2025-07-21,CUST-037,AeroBook 14,Electronics,2,58990,0.0,Chennai,Tamil Nadu,Credit card
+ORD-2025-000266,2025-07-08,CUST-038,Ceramic Mug Set,Home & Living,4,1290,0.0,Delhi,Delhi,Credit card
+ORD-2025-000267,2025-07-01,CUST-136,Planner 2026,Stationery,2,790,0.1,Pune,Maharashtra,UPI
+ORD-2025-000267,2025-07-01,CUST-136,USB-C Dock,Electronics,1,6990,0.05,Pune,Maharashtra,UPI
+ORD-2025-000268,2025-07-11,CUST-112,4K Smart Monitor,Electronics,3,26990,0.05,Delhi,Delhi,UPI
+ORD-2025-000268,2025-07-11,CUST-112,AeroBook Pro,Electronics,1,84990,0.0,Delhi,Delhi,UPI
+ORD-2025-000269,2025-07-04,CUST-178,Everyday Backpack,Accessories,4,3290,0.2,Bengaluru,Karnataka,UPI
+ORD-2025-000269,2025-07-04,CUST-178,Cotton Overshirt,Apparel,1,2490,0.05,Bengaluru,Karnataka,UPI
+ORD-2025-000270,2025-07-06,CUST-119,Linen Bedding Set,Home & Living,5,8990,0.0,Mumbai,Maharashtra,Net banking
+ORD-2025-000270,2025-07-06,CUST-119,Noise-Cancel Earbuds,Electronics,3,4990,0.1,Mumbai,Maharashtra,Net banking
+ORD-2025-000271,2025-07-21,,Cotton Overshirt,Apparel,2,2490,0.15,Bengaluru,Karnataka,UPI
+ORD-2025-000272,2025-07-27,CUST-063,USB-C Dock,Electronics,4,6990,0.0,Hyderabad,Telangana,UPI
+ORD-2025-000272,2025-07-27,CUST-063,Noise-Cancel Earbuds,Electronics,3,4990,0.2,Hyderabad,Telangana,UPI
+ORD-2025-000273,2025-07-31,CUST-012,Cotton Overshirt,Apparel,1,2490,0.0,Pune,Maharashtra,Wallet
+ORD-2025-000273,2025-07-31,CUST-012,Pour-Over Coffee Set,Home & Living,2,3790,0.0,Pune,Maharashtra,Wallet
+ORD-2025-000274,2025-07-15,CUST-024,Mechanical Keyboard,Electronics,1,5490,0.2,Chennai,Tamil Nadu,Net banking
+ORD-2025-000274,2025-07-15,CUST-024,Planner 2026,Stationery,1,790,0.0,Chennai,Tamil Nadu,Net banking
+ORD-2025-000274,2025-07-15,CUST-024,Aluminium Laptop Stand,Accessories,3,2790,0.05,Chennai,Tamil Nadu,Net banking
+ORD-2025-000275,2025-07-05,CUST-019,Everyday Backpack,Accessories,1,3290,0.1,Pune,Maharashtra,Debit card
+ORD-2025-000275,2025-07-05,CUST-019,Ceramic Mug Set,Home & Living,1,1290,0.15,Pune,Maharashtra,Debit card
+ORD-2025-000275,2025-07-05,CUST-019,Portable SSD 1TB,Electronics,2,8990,0.2,Pune,Maharashtra,Debit card
+ORD-2025-000276,2025-07-13,CUST-097,Wellness Journal,Stationery,2,590,0.0,Bengaluru,Karnataka,Credit card
+ORD-2025-000277,2025-07-19,CUST-078,4K Smart Monitor,Electronics,1,26990,0.0,Ahmedabad,Gujarat,UPI
+ORD-2025-000278,2025-07-22,CUST-110,Hydration Serum,Beauty,2,1490,0.0,Pune,Maharashtra,Wallet
+ORD-2025-000278,2025-07-22,CUST-110,Gentle Cleanser,Beauty,2,690,0.1,Pune,Maharashtra,Wallet
+ORD-2025-000279,2025-07-02,CUST-146,Performance Sneakers,Apparel,1,6490,0.0,Mumbai,Maharashtra,UPI
+ORD-2025-000279,2025-07-02,CUST-146,Wellness Journal,Stationery,3,590,0.0,Mumbai,Maharashtra,UPI
+ORD-2025-000280,2025-07-17,CUST-080,Cotton Overshirt,Apparel,1,2490,0.1,Chennai,Tamil Nadu,Debit card
+ORD-2025-000280,2025-07-17,CUST-080,Noise-Cancel Earbuds,Electronics,4,4990,0.0,Chennai,Tamil Nadu,Debit card
+ORD-2025-000281,2025-07-24,CUST-047,Gentle Cleanser,Beauty,2,690,0.05,Bengaluru,Karnataka,UPI
+ORD-2025-000281,2025-07-24,CUST-047,Portable SSD 1TB,Electronics,1,8990,0.0,Bengaluru,Karnataka,UPI
+ORD-2025-000282,2025-07-07,CUST-162,Aluminium Laptop Stand,Accessories,1,2790,0.0,Chennai,Tamil Nadu,UPI
+ORD-2025-000282,2025-07-07,CUST-162,AeroBook Pro,Electronics,2,84990,0.05,Chennai,Tamil Nadu,UPI
+ORD-2025-000283,2025-07-30,CUST-140,Gentle Cleanser,Beauty,1,690,0.0,Hyderabad,Telangana,UPI
+ORD-2025-000283,2025-07-30,CUST-140,AeroBook Pro,Electronics,1,84990,0.15,Hyderabad,Telangana,UPI
+ORD-2025-000284,2025-07-02,CUST-131,Pour-Over Coffee Set,Home & Living,4,3790,0.1,Chennai,Tamil Nadu,Net banking
+ORD-2025-000285,2025-07-27,CUST-179,Mechanical Keyboard,Electronics,1,5490,0.2,Ahmedabad,Gujarat,UPI
+ORD-2025-000285,2025-07-27,CUST-179,Pulse Wireless Headphones,Electronics,2,7990,0.0,Ahmedabad,Gujarat,UPI
+ORD-2025-000285,2025-07-27,CUST-179,Performance Sneakers,Apparel,1,6490,0.15,Ahmedabad,Gujarat,UPI
+ORD-2025-000286,2025-07-04,CUST-138,Precision Pen Set,Stationery,2,490,0.05,Kolkata,West Bengal,Debit card
+ORD-2025-000287,2025-07-19,CUST-120,Wellness Journal,Stationery,4,590,0.0,Hyderabad,Telangana,Wallet
+ORD-2025-000287,2025-07-19,CUST-120,Portable SSD 1TB,Electronics,1,8990,0.0,Hyderabad,Telangana,Wallet
+ORD-2025-000288,2025-07-26,CUST-086,Everyday Backpack,Accessories,1,3290,0.05,Pune,Maharashtra,Debit card
+ORD-2025-000288,2025-07-26,CUST-086,Wellness Journal,Stationery,1,590,0.05,Pune,Maharashtra,Debit card
+ORD-2025-000289,2025-07-16,CUST-013,Gentle Cleanser,Beauty,1,690,0.0,Chennai,Tamil Nadu,Net banking
+ORD-2025-000289,2025-07-16,CUST-013,Wireless Mouse,Accessories,2,1890,0.0,Chennai,Tamil Nadu,Net banking
+ORD-2025-000290,2025-07-20,CUST-065,Pour-Over Coffee Set,Home & Living,4,3790,0.1,Hyderabad,Telangana,Net banking
+ORD-2025-000290,2025-07-20,CUST-065,Wellness Journal,Stationery,2,590,0.05,Hyderabad,Telangana,Net banking
+ORD-2025-000291,2025-07-06,CUST-174,USB-C Dock,Electronics,1,6990,0.0,Mumbai,Maharashtra,Net banking
+ORD-2025-000292,2025-07-26,CUST-004,Portable SSD 1TB,Electronics,2,8990,0.1,Chennai,Tamil Nadu,Net banking
+ORD-2025-000292,2025-07-26,CUST-004,Linen Bedding Set,Home & Living,3,8990,0.0,Chennai,Tamil Nadu,Net banking
+ORD-2025-000292,2025-07-26,CUST-004,4K Smart Monitor,Electronics,3,26990,0.0,Chennai,Tamil Nadu,Net banking
+ORD-2025-000293,2025-07-24,CUST-128,Noise-Cancel Earbuds,Electronics,5,4990,0.0,Pune,Maharashtra,UPI
+ORD-2025-000293,2025-07-24,CUST-128,Planner 2026,Stationery,2,790,0.0,Pune,Maharashtra,UPI
+ORD-2025-000293,2025-07-24,CUST-128,Canvas Tote,Apparel,5,790,0.05,Pune,Maharashtra,UPI
+ORD-2025-000294,2025-07-04,CUST-013,Ceramic Mug Set,Home & Living,2,1290,0.1,Pune,Maharashtra,Cash on delivery
+ORD-2025-000294,2025-07-04,CUST-013,Portable SSD 1TB,Electronics,2,8990,0.05,Pune,Maharashtra,Cash on delivery
+ORD-2025-000295,2025-07-19,CUST-006,Travel Organizer,Accessories,2,1490,0.1,Chennai,Tamil Nadu,Debit card
+ORD-2025-000295,2025-07-19,CUST-006,Wellness Journal,Stationery,1,590,0.05,Chennai,Tamil Nadu,Debit card
+ORD-2025-000296,2025-07-29,CUST-178,Gentle Cleanser,Beauty,5,690,0.05,Chennai,Tamil Nadu,UPI
+ORD-2025-000297,2025-07-26,CUST-089,Wellness Journal,Stationery,3,590,0.0,Delhi,Delhi,Credit card
+ORD-2025-000297,2025-07-26,CUST-089,Gentle Cleanser,Beauty,2,690,0.05,Delhi,Delhi,Credit card
+ORD-2025-000298,2025-07-28,CUST-020,Precision Pen Set,Stationery,1,490,0.1,Ahmedabad,Gujarat,UPI
+ORD-2025-000299,2025-07-30,CUST-112,Gentle Cleanser,Beauty,1,690,0.0,Delhi,Delhi,Wallet
+ORD-2025-000299,2025-07-30,CUST-112,Mechanical Keyboard,Electronics,2,5490,0.0,Delhi,Delhi,Wallet
+ORD-2025-000299,2025-07-30,CUST-112,Aluminium Laptop Stand,Accessories,3,2790,0.0,Delhi,Delhi,Wallet
+ORD-2025-000300,2025-07-08,CUST-134,Pulse Wireless Headphones,Electronics,1,7990,0.1,Hyderabad,Telangana,Credit card
+ORD-2025-000300,2025-07-08,CUST-134,Gentle Cleanser,Beauty,1,690,0.0,Hyderabad,Telangana,Credit card
+ORD-2025-000301,2025-08-06,CUST-098,Pour-Over Coffee Set,Home & Living,1,3790,0.0,Delhi,Delhi,Cash on delivery
+ORD-2025-000302,2025-08-07,CUST-014,AeroBook Pro,Electronics,1,84990,0.0,Chennai,Tamil Nadu,UPI
+ORD-2025-000302,2025-08-07,CUST-014,Pour-Over Coffee Set,Home & Living,1,3790,0.1,Chennai,Tamil Nadu,UPI
+ORD-2025-000303,2025-08-26,CUST-084,AeroBook Pro,Electronics,1,84990,0.05,Hyderabad,Telangana,Cash on delivery
+ORD-2025-000303,2025-08-26,CUST-084,Ceramic Mug Set,Home & Living,4,1290,0.1,Hyderabad,Telangana,Cash on delivery
+ORD-2025-000304,2025-08-16,CUST-091,4K Smart Monitor,Electronics,2,26990,0.0,Chennai,Tamil Nadu,Credit card
+ORD-2025-000305,2025-08-06,CUST-121,Wireless Mouse,Accessories,2,1890,0.05,Pune,Maharashtra,Cash on delivery
+ORD-2025-000305,2025-08-06,CUST-121,Ceramic Mug Set,Home & Living,1,1290,0.1,Pune,Maharashtra,Cash on delivery
+ORD-2025-000305,2025-08-06,CUST-121,Planner 2026,Stationery,3,790,0.05,Pune,Maharashtra,Cash on delivery
+ORD-2025-000306,2025-08-07,CUST-107,Classic Crew Tee,Apparel,1,990,0.0,Chennai,Tamil Nadu,Credit card
+ORD-2025-000306,2025-08-07,CUST-107,Everyday Backpack,Accessories,1,3290,0.1,Chennai,Tamil Nadu,Credit card
+ORD-2025-000307,2025-08-02,CUST-004,Portable SSD 1TB,Electronics,4,8990,0.0,Chennai,Tamil Nadu,Debit card
+ORD-2025-000308,2025-08-20,CUST-043,Noise-Cancel Earbuds,Electronics,4,4990,0.05,Mumbai,Maharashtra,UPI
+ORD-2025-000309,2025-08-02,CUST-031,Aluminium Laptop Stand,Accessories,1,2790,0.1,Delhi,Delhi,Cash on delivery
+ORD-2025-000309,2025-08-02,CUST-031,Cotton Overshirt,Apparel,1,2490,0.05,Delhi,Delhi,Cash on delivery
+ORD-2025-000310,2025-08-20,CUST-161,Hydration Serum,Beauty,2,1490,0.1,Hyderabad,Telangana,UPI
+ORD-2025-000310,2025-08-20,CUST-161,Precision Pen Set,Stationery,2,490,0.05,Hyderabad,Telangana,UPI
+ORD-2025-000310,2025-08-20,CUST-161,Planner 2026,Stationery,1,790,0.05,Hyderabad,Telangana,UPI
+ORD-2025-000311,2025-08-14,CUST-139,Wellness Journal,Stationery,1,590,0.0,Pune,Maharashtra,Debit card
+ORD-2025-000312,2025-08-02,CUST-118,Classic Crew Tee,Apparel,2,990,0.1,Hyderabad,Telangana,Cash on delivery
+ORD-2025-000312,2025-08-02,CUST-118,Ceramic Mug Set,Home & Living,5,1290,0.05,Hyderabad,Telangana,Cash on delivery
+ORD-2025-000312,2025-08-02,CUST-118,Performance Sneakers,Apparel,2,6490,0.0,Hyderabad,Telangana,Cash on delivery
+ORD-2025-000313,2025-08-16,CUST-014,Linen Bedding Set,Home & Living,1,8990,,Ahmedabad,Gujarat,Debit card
+ORD-2025-000314,2025-08-30,CUST-079,Linen Bedding Set,Home & Living,3,8990,0.0,Chennai,Tamil Nadu,UPI
+ORD-2025-000314,2025-08-30,CUST-079,Pour-Over Coffee Set,Home & Living,1,3790,0.0,Chennai,Tamil Nadu,UPI
+ORD-2025-000315,2025-08-03,CUST-157,AeroBook 14,Electronics,1,58990,0.1,Mumbai,Maharashtra,Cash on delivery
+ORD-2025-000315,2025-08-03,CUST-157,AeroBook Pro,Electronics,2,84990,0.0,Mumbai,Maharashtra,Cash on delivery
+ORD-2025-000316,2025-08-04,CUST-089,Performance Sneakers,Apparel,2,6490,0.05,Delhi,Delhi,UPI
+ORD-2025-000317,2025-08-10,CUST-126,Portable SSD 1TB,Electronics,1,8990,0.0,Delhi,Delhi,UPI
+ORD-2025-000317,2025-08-10,CUST-126,Performance Sneakers,Apparel,3,6490,0.0,Delhi,Delhi,UPI
+ORD-2025-000317,2025-08-10,CUST-126,Cotton Overshirt,Apparel,3,2490,0.05,Delhi,Delhi,UPI
+ORD-2025-000318,2025-08-17,CUST-085,Desk Lamp,Home & Living,1,3290,0.1,Hyderabad,Telangana,Credit card
+ORD-2025-000319,2025-08-24,CUST-052,Wireless Mouse,Accessories,5,1890,0.05,Pune,Maharashtra,Credit card
+ORD-2025-000319,2025-08-24,CUST-052,Portable SSD 1TB,Electronics,2,8990,0.0,Pune,Maharashtra,Credit card
+ORD-2025-000319,2025-08-24,CUST-052,Noise-Cancel Earbuds,Electronics,2,4990,0.05,Pune,Maharashtra,Credit card
+ORD-2025-000320,2025-08-17,CUST-175,Cotton Overshirt,Apparel,1,2490,0.1,Pune,Maharashtra,Credit card
+ORD-2025-000321,2025-08-18,CUST-073,Ceramic Mug Set,Home & Living,1,1290,0.1,Chennai,Tamil Nadu,Debit card
+ORD-2025-000321,2025-08-18,CUST-073,Aluminium Laptop Stand,Accessories,1,2790,0.2,Chennai,Tamil Nadu,Debit card
+ORD-2025-000322,2025-08-26,CUST-129,Classic Crew Tee,Apparel,2,990,0.05,Ahmedabad,Gujarat,UPI
+ORD-2025-000323,2025-08-19,CUST-056,Gentle Cleanser,Beauty,1,690,0.0,Kolkata,West Bengal,Credit card
+ORD-2025-000324,2025-08-02,CUST-065,Performance Sneakers,Apparel,3,6490,0.1,Pune,Maharashtra,UPI
+ORD-2025-000325,2025-08-04,CUST-148,4K Smart Monitor,Electronics,1,26990,0.05,Hyderabad,Telangana,Debit card
+ORD-2025-000326,2025-08-16,CUST-121,Pulse Wireless Headphones,Electronics,4,7990,0.05,Bengaluru,Karnataka,UPI
+ORD-2025-000327,2025-08-23,CUST-157,USB-C Dock,Electronics,1,6990,0.05,Mumbai,Maharashtra,UPI
+ORD-2025-000327,2025-08-23,CUST-157,Pour-Over Coffee Set,Home & Living,3,3790,0.1,Mumbai,Maharashtra,UPI
+ORD-2025-000328,2025-08-02,CUST-029,Performance Sneakers,Apparel,1,6490,0.0,Chennai,Tamil Nadu,Debit card
+ORD-2025-000328,2025-08-02,CUST-029,Desk Lamp,Home & Living,2,3290,0.05,Chennai,Tamil Nadu,Debit card
+ORD-2025-000329,2025-08-27,CUST-173,Classic Crew Tee,Apparel,3,990,0.05,Pune,Maharashtra,Credit card
+ORD-2025-000330,2025-08-20,CUST-089,Travel Organizer,Accessories,2,1490,0.1,Hyderabad,Telangana,Wallet
+ORD-2025-000330,2025-08-20,CUST-089,Performance Sneakers,Apparel,1,6490,0.0,Hyderabad,Telangana,Wallet
+ORD-2025-000331,2025-08-06,CUST-159,Canvas Tote,Apparel,3,790,0.1,Kolkata,West Bengal,Debit card
+ORD-2025-000332,2025-08-30,CUST-004,Linen Bedding Set,Home & Living,2,8990,0.05,Mumbai,Maharashtra,Credit card
+ORD-2025-000332,2025-08-30,CUST-004,4K Smart Monitor,Electronics,1,26990,0.0,Mumbai,Maharashtra,Credit card
+ORD-2025-000333,2025-08-14,CUST-067,Wellness Journal,Stationery,3,590,0.05,Pune,Maharashtra,Debit card
+ORD-2025-000334,2025-08-08,CUST-166,Pulse Wireless Headphones,Electronics,3,7990,0.05,Mumbai,Maharashtra,Credit card
+ORD-2025-000334,2025-08-08,CUST-166,Gentle Cleanser,Beauty,1,690,0.05,Mumbai,Maharashtra,Credit card
+ORD-2025-000335,2025-08-06,CUST-121,Hydration Serum,Beauty,2,1490,0.15,Chennai,Tamil Nadu,UPI
+ORD-2025-000335,2025-08-06,CUST-121,Linen Bedding Set,Home & Living,1,8990,0.2,Chennai,Tamil Nadu,UPI
+ORD-2025-000336,2025-08-26,CUST-017,Daily SPF 50,Beauty,1,890,0.1,Ahmedabad,Gujarat,Debit card
+ORD-2025-000337,2025-08-01,CUST-017,Planner 2026,Stationery,3,790,0.1,Kolkata,West Bengal,UPI
+ORD-2025-000338,2025-08-16,CUST-108,Precision Pen Set,Stationery,1,490,0.2,Hyderabad,Telangana,Debit card
+ORD-2025-000338,2025-08-16,CUST-108,AeroBook 14,Electronics,1,58990,0.0,Hyderabad,Telangana,Debit card
+ORD-2025-000339,2025-08-19,CUST-107,Everyday Backpack,Accessories,2,3290,0.0,Bengaluru,Karnataka,Debit card
+ORD-2025-000340,2025-08-18,CUST-172,4K Smart Monitor,Electronics,2,26990,0.1,Delhi,Delhi,UPI
+ORD-2025-000341,2025-08-03,CUST-174,Daily SPF 50,Beauty,3,890,0.0,Mumbai,Maharashtra,Credit card
+ORD-2025-000341,2025-08-03,CUST-174,Noise-Cancel Earbuds,Electronics,1,4990,0.15,Mumbai,Maharashtra,Credit card
+ORD-2025-000342,2025-08-20,CUST-139,AeroBook Pro,Electronics,1,84990,0.1,Bengaluru,Karnataka,Cash on delivery
+ORD-2025-000342,2025-08-20,CUST-139,Precision Pen Set,Stationery,2,490,0.0,Bengaluru,Karnataka,Cash on delivery
+ORD-2025-000343,2025-08-17,CUST-076,4K Smart Monitor,Electronics,1,26990,0.1,Bengaluru,Karnataka,Credit card
+ORD-2025-000344,2025-09-24,CUST-151,Precision Pen Set,Stationery,1,490,0.0,Ahmedabad,Gujarat,Credit card
+ORD-2025-000345,2025-09-01,CUST-047,Noise-Cancel Earbuds,Electronics,1,4990,0.0,Kolkata,West Bengal,UPI
+ORD-2025-000345,2025-09-01,CUST-047,Cotton Overshirt,Apparel,2,2490,0.2,Kolkata,West Bengal,UPI
+ORD-2025-000346,2025-09-22,CUST-172,Hydration Serum,Beauty,1,1490,0.05,Mumbai,Maharashtra,UPI
+ORD-2025-000346,2025-09-22,CUST-172,Daily SPF 50,Beauty,3,890,0.05,Mumbai,Maharashtra,UPI
+ORD-2025-000347,2025-09-07,CUST-170,Aluminium Laptop Stand,Accessories,2,2790,0.0,Ahmedabad,Gujarat,Credit card
+ORD-2025-000347,2025-09-07,CUST-170,USB-C Dock,Electronics,1,6990,0.0,Ahmedabad,Gujarat,Credit card
+ORD-2025-000348,2025-09-27,CUST-106,Pour-Over Coffee Set,Home & Living,1,3790,0.0,Kolkata,West Bengal,UPI
+ORD-2025-000348,2025-09-27,CUST-106,Aluminium Laptop Stand,Accessories,1,2790,0.15,Kolkata,West Bengal,UPI
+ORD-2025-000349,2025-09-05,CUST-030,Planner 2026,Stationery,2,790,0.1,Delhi,Delhi,UPI
+ORD-2025-000350,2025-09-11,CUST-017,Aluminium Laptop Stand,Accessories,2,2790,0.0,Mumbai,Maharashtra,UPI
+ORD-2025-000351,2025-09-16,CUST-016,Hydration Serum,Beauty,1,1490,0.15,Hyderabad,Telangana,UPI
+ORD-2025-000352,2025-09-28,CUST-121,Desk Lamp,Home & Living,2,3290,0.1,Hyderabad,Telangana,Wallet
+ORD-2025-000353,2025-09-28,CUST-095,Classic Crew Tee,Apparel,4,990,0.0,Delhi,Delhi,UPI
+ORD-2025-000353,2025-09-28,CUST-095,Aluminium Laptop Stand,Accessories,1,2790,0.15,Delhi,Delhi,UPI
+ORD-2025-000354,2025-09-25,CUST-042,Wireless Mouse,Accessories,4,1890,0.0,Pune,Maharashtra,UPI
+ORD-2025-000354,2025-09-25,CUST-042,Planner 2026,Stationery,2,790,0.05,Pune,Maharashtra,UPI
+ORD-2025-000355,2025-09-12,CUST-135,Canvas Tote,Apparel,1,790,0.15,Pune,Maharashtra,Debit card
+ORD-2025-000356,2025-09-28,CUST-130,Mechanical Keyboard,Electronics,1,5490,0.1,Kolkata,West Bengal,UPI
+ORD-2025-000357,2025-09-18,CUST-128,Precision Pen Set,Stationery,2,490,0.2,Pune,Maharashtra,UPI
+ORD-2025-000357,2025-09-18,CUST-128,Canvas Tote,Apparel,1,790,0.2,Pune,Maharashtra,UPI
+ORD-2025-000358,2025-09-09,CUST-093,Gentle Cleanser,Beauty,2,690,0.0,Hyderabad,Telangana,Debit card
+ORD-2025-000359,2025-09-27,CUST-033,Wellness Journal,Stationery,2,590,0.1,Bengaluru,Karnataka,Credit card
+ORD-2025-000360,2025-09-25,CUST-003,Wireless Mouse,Accessories,1,1890,0.1,Hyderabad,Telangana,Wallet
+ORD-2025-000360,2025-09-25,CUST-003,Gentle Cleanser,Beauty,2,690,0.0,Hyderabad,Telangana,Wallet
+ORD-2025-000360,2025-09-25,CUST-003,Pour-Over Coffee Set,Home & Living,4,3790,0.05,Hyderabad,Telangana,Wallet
+ORD-2025-000361,2025-09-08,CUST-121,Planner 2026,Stationery,3,790,0.1,Hyderabad,Telangana,Cash on delivery
+ORD-2025-000361,2025-09-08,CUST-121,Daily SPF 50,Beauty,5,890,0.0,Hyderabad,Telangana,Cash on delivery
+ORD-2025-000361,2025-09-08,CUST-121,Pour-Over Coffee Set,Home & Living,1,3790,0.1,Hyderabad,Telangana,Cash on delivery
+ORD-2025-000362,2025-09-24,CUST-045,Aluminium Laptop Stand,Accessories,1,2790,0.05,Kolkata,West Bengal,Net banking
+ORD-2025-000363,2025-09-19,CUST-176,Mechanical Keyboard,Electronics,4,5490,0.0,Chennai,Tamil Nadu,Debit card
+ORD-2025-000363,2025-09-19,CUST-176,Wireless Mouse,Accessories,5,1890,0.05,Chennai,Tamil Nadu,Debit card
+ORD-2025-000364,2025-09-26,CUST-094,Mechanical Keyboard,Electronics,1,5490,0.05,Chennai,Tamil Nadu,Debit card
+ORD-2025-000364,2025-09-26,CUST-094,Wireless Mouse,Accessories,1,1890,0.15,Chennai,Tamil Nadu,Debit card
+ORD-2025-000365,2025-09-17,CUST-084,Canvas Tote,Apparel,1,790,0.0,Kolkata,West Bengal,Cash on delivery
+ORD-2025-000366,2025-09-08,CUST-134,Linen Bedding Set,Home & Living,3,8990,0.1,Ahmedabad,Gujarat,Wallet
+ORD-2025-000366,2025-09-08,CUST-134,Wellness Journal,Stationery,3,590,0.0,Ahmedabad,Gujarat,Wallet
+ORD-2025-000367,2025-09-06,CUST-035,Hydration Serum,Beauty,1,1490,0.0,Ahmedabad,Gujarat,UPI
+ORD-2025-000367,2025-09-06,CUST-035,Linen Bedding Set,Home & Living,2,8990,0.05,Ahmedabad,Gujarat,UPI
+ORD-2025-000368,2025-09-16,CUST-058,Classic Crew Tee,Apparel,1,990,0.0,Bengaluru,Karnataka,UPI
+ORD-2025-000368,2025-09-16,CUST-058,Performance Sneakers,Apparel,2,6490,0.1,Bengaluru,Karnataka,UPI
+ORD-2025-000369,2025-09-04,CUST-029,Aluminium Laptop Stand,Accessories,1,2790,0.0,Delhi,Delhi,Credit card
+ORD-2025-000370,2025-09-25,CUST-040,Performance Sneakers,Apparel,2,6490,0.0,Ahmedabad,Gujarat,Debit card
+ORD-2025-000371,2025-09-26,CUST-079,USB-C Dock,Electronics,1,6990,0.05,Hyderabad,Telangana,UPI
+ORD-2025-000372,2025-09-24,CUST-008,Precision Pen Set,Stationery,3,490,0.0,Delhi,Delhi,UPI
+ORD-2025-000373,2025-09-29,CUST-009,Planner 2026,Stationery,1,790,0.0,Mumbai,Maharashtra,Debit card
+ORD-2025-000373,2025-09-29,CUST-009,Daily SPF 50,Beauty,1,890,0.0,Mumbai,Maharashtra,Debit card
+ORD-2025-000373,2025-09-29,CUST-009,Cotton Overshirt,Apparel,1,2490,0.0,Mumbai,Maharashtra,Debit card
+ORD-2025-000374,2025-09-22,CUST-047,Everyday Backpack,Accessories,1,3290,0.0,Hyderabad,Telangana,Cash on delivery
+ORD-2025-000375,2025-09-14,CUST-128,Performance Sneakers,Apparel,1,6490,0.05,Pune,Maharashtra,Wallet
+ORD-2025-000375,2025-09-14,CUST-128,Noise-Cancel Earbuds,Electronics,1,4990,0.05,Pune,Maharashtra,Wallet
+ORD-2025-000375,2025-09-14,CUST-128,Gentle Cleanser,Beauty,2,690,0.15,Pune,Maharashtra,Wallet
+ORD-2025-000376,2025-09-02,CUST-129,USB-C Dock,Electronics,3,6990,0.15,Kolkata,West Bengal,Wallet
+ORD-2025-000376,2025-09-02,CUST-129,Ceramic Mug Set,Home & Living,1,1290,0.05,Kolkata,West Bengal,Wallet
+ORD-2025-000377,2025-09-19,CUST-150,Cotton Overshirt,Apparel,2,2490,0.05,Kolkata,West Bengal,UPI
+ORD-2025-000377,2025-09-19,CUST-150,Ceramic Mug Set,Home & Living,2,1290,0.1,Kolkata,West Bengal,UPI
+ORD-2025-000377,2025-09-19,CUST-150,Performance Sneakers,Apparel,1,6490,0.15,Kolkata,West Bengal,UPI
+ORD-2025-000378,2025-09-18,CUST-044,Performance Sneakers,Apparel,1,6490,0.15,Hyderabad,Telangana,UPI
+ORD-2025-000378,2025-09-18,CUST-044,Canvas Tote,Apparel,2,790,0.15,Hyderabad,Telangana,UPI
+ORD-2025-000378,2025-09-18,CUST-044,Travel Organizer,Accessories,1,1490,0.0,Hyderabad,Telangana,UPI
+ORD-2025-000379,2025-09-16,CUST-026,Everyday Backpack,Accessories,2,3290,0.2,Pune,Maharashtra,Wallet
+ORD-2025-000379,2025-09-16,CUST-026,Wireless Mouse,Accessories,1,1890,0.1,Pune,Maharashtra,Wallet
+ORD-2025-000379,2025-09-16,CUST-026,Wellness Journal,Stationery,1,590,0.05,Pune,Maharashtra,Wallet
+ORD-2025-000380,2025-09-14,CUST-144,Aluminium Laptop Stand,Accessories,1,2790,0.15,Delhi,Delhi,Credit card
+ORD-2025-000380,2025-09-14,CUST-144,Planner 2026,Stationery,1,790,0.05,Delhi,Delhi,Credit card
+ORD-2025-000381,2025-09-30,CUST-104,Canvas Tote,Apparel,2,790,0.1,Hyderabad,Telangana,Cash on delivery
+ORD-2025-000382,2025-09-29,CUST-054,Everyday Backpack,Accessories,1,3290,0.15,Chennai,Tamil Nadu,Debit card
+ORD-2025-000383,2025-09-16,CUST-105,Hydration Serum,Beauty,2,1490,0.0,Pune,Maharashtra,Credit card
+ORD-2025-000383,2025-09-16,CUST-105,Linen Bedding Set,Home & Living,1,8990,0.0,Pune,Maharashtra,Credit card
+ORD-2025-000384,2025-09-29,CUST-119,Noise-Cancel Earbuds,Electronics,1,4990,0.05,Kolkata,West Bengal,UPI
+ORD-2025-000384,2025-09-29,CUST-119,Gentle Cleanser,Beauty,1,690,0.05,Kolkata,West Bengal,UPI
+ORD-2025-000385,2025-09-01,CUST-166,Everyday Backpack,Accessories,1,3290,0.05,Delhi,Delhi,Cash on delivery
+ORD-2025-000386,2025-09-02,CUST-094,Linen Bedding Set,Home & Living,5,8990,0.0,Kolkata,West Bengal,Cash on delivery
+ORD-2025-000387,2025-10-17,CUST-104,Performance Sneakers,Apparel,1,6490,0.0,Pune,Maharashtra,Cash on delivery
+ORD-2025-000387,2025-10-17,CUST-104,Ceramic Mug Set,Home & Living,1,1290,0.0,Pune,Maharashtra,Cash on delivery
+ORD-2025-000388,2025-10-17,CUST-099,Classic Crew Tee,Apparel,1,990,0.1,Hyderabad,Telangana,UPI
+ORD-2025-000389,2025-10-30,CUST-131,Portable SSD 1TB,Electronics,2,8990,0.0,Hyderabad,Telangana,Debit card
+ORD-2025-000389,2025-10-30,CUST-131,Wellness Journal,Stationery,1,590,0.0,Hyderabad,Telangana,Debit card
+ORD-2025-000390,2025-10-27,CUST-103,Linen Bedding Set,Home & Living,4,8990,0.1,Kolkata,West Bengal,Cash on delivery
+ORD-2025-000390,2025-10-27,CUST-103,Canvas Tote,Apparel,1,790,0.05,Kolkata,West Bengal,Cash on delivery
+ORD-2025-000391,2025-10-26,CUST-001,Pulse Wireless Headphones,Electronics,2,7990,0.05,Bengaluru,Karnataka,Debit card
+ORD-2025-000391,2025-10-26,CUST-001,Linen Bedding Set,Home & Living,1,8990,0.0,Bengaluru,Karnataka,Debit card
+ORD-2025-000392,2025-10-26,CUST-113,Pulse Wireless Headphones,Electronics,3,7990,0.05,Delhi,Delhi,Credit card
+ORD-2025-000392,2025-10-26,CUST-113,Wellness Journal,Stationery,1,590,0.05,Delhi,Delhi,Credit card
+ORD-2025-000393,2025-10-22,CUST-016,Classic Crew Tee,Apparel,4,990,0.0,Bengaluru,Karnataka,UPI
+ORD-2025-000393,2025-10-22,CUST-016,Ceramic Mug Set,Home & Living,4,1290,0.0,Bengaluru,Karnataka,UPI
+ORD-2025-000394,2025-10-29,CUST-008,Classic Crew Tee,Apparel,2,990,0.0,,,UPI
+ORD-2025-000394,2025-10-29,CUST-008,Pour-Over Coffee Set,Home & Living,5,3790,0.0,Ahmedabad,Gujarat,UPI
+ORD-2025-000395,2025-10-11,CUST-035,Pulse Wireless Headphones,Electronics,3,7990,0.0,Kolkata,West Bengal,UPI
+ORD-2025-000395,2025-10-11,CUST-035,Noise-Cancel Earbuds,Electronics,3,4990,0.2,Kolkata,West Bengal,UPI
+ORD-2025-000396,2025-10-30,CUST-146,USB-C Dock,Electronics,1,6990,0.15,Delhi,Delhi,Net banking
+ORD-2025-000397,2025-10-21,CUST-158,Ceramic Mug Set,Home & Living,2,1290,0.0,Bengaluru,Karnataka,Cash on delivery
+ORD-2025-000398,2025-10-17,CUST-118,Portable SSD 1TB,Electronics,3,8990,0.0,Delhi,Delhi,Credit card
+ORD-2025-000399,2025-10-06,CUST-046,Mechanical Keyboard,Electronics,1,5490,0.0,Kolkata,West Bengal,Debit card
+ORD-2025-000399,2025-10-06,CUST-046,Daily SPF 50,Beauty,1,890,0.2,Kolkata,West Bengal,Debit card
+ORD-2025-000400,2025-10-28,CUST-103,Wellness Journal,Stationery,2,590,0.1,Pune,Maharashtra,Credit card
+ORD-2025-000400,2025-10-28,CUST-103,Cotton Overshirt,Apparel,3,2490,0.05,Pune,Maharashtra,Credit card
+ORD-2025-000401,2025-10-05,CUST-145,AeroBook Pro,Electronics,1,84990,0.05,Kolkata,West Bengal,Wallet
+ORD-2025-000402,2025-10-26,CUST-071,AeroBook Pro,Electronics,1,84990,0.1,Ahmedabad,Gujarat,UPI
+ORD-2025-000402,2025-10-26,CUST-071,Gentle Cleanser,Beauty,1,690,0.1,Ahmedabad,Gujarat,UPI
+ORD-2025-000403,2025-10-01,CUST-113,Cotton Overshirt,Apparel,1,2490,0.0,Kolkata,West Bengal,Credit card
+ORD-2025-000404,2025-10-10,CUST-006,Daily SPF 50,Beauty,2,890,0.05,Kolkata,West Bengal,Credit card
+ORD-2025-000404,2025-10-10,CUST-006,Pulse Wireless Headphones,Electronics,1,7990,0.05,Kolkata,West Bengal,Credit card
+ORD-2025-000404,2025-10-10,CUST-006,Linen Bedding Set,Home & Living,3,8990,0.0,Kolkata,West Bengal,Credit card
+ORD-2025-000405,2025-10-14,CUST-097,Travel Organizer,Accessories,3,1490,0.05,Pune,Maharashtra,Net banking
+ORD-2025-000406,2025-10-05,CUST-144,Wireless Mouse,Accessories,2,1890,0.0,Delhi,Delhi,Debit card
+ORD-2025-000406,2025-10-05,CUST-144,Linen Bedding Set,Home & Living,4,8990,0.0,Delhi,Delhi,Debit card
+ORD-2025-000407,2025-10-23,CUST-012,Gentle Cleanser,Beauty,2,690,0.05,Delhi,Delhi,UPI
+ORD-2025-000408,2025-10-06,CUST-165,AeroBook Pro,Electronics,2,84990,0.0,Bengaluru,Karnataka,UPI
+ORD-2025-000408,2025-10-06,CUST-165,Planner 2026,Stationery,1,790,0.15,Bengaluru,Karnataka,UPI
+ORD-2025-000408,2025-10-06,CUST-165,4K Smart Monitor,Electronics,1,26990,0.0,Bengaluru,Karnataka,UPI
+ORD-2025-000409,2025-10-19,CUST-167,Ceramic Mug Set,Home & Living,2,1290,0.0,Delhi,Delhi,Cash on delivery
+ORD-2025-000409,2025-10-19,CUST-167,Pulse Wireless Headphones,Electronics,2,7990,0.05,Delhi,Delhi,Cash on delivery
+ORD-2025-000410,2025-10-17,CUST-037,AeroBook 14,Electronics,2,58990,0.2,Hyderabad,Telangana,Wallet
+ORD-2025-000411,2025-10-08,CUST-171,Planner 2026,Stationery,1,790,0.05,Kolkata,West Bengal,UPI
+ORD-2025-000411,2025-10-08,CUST-171,USB-C Dock,Electronics,3,6990,0.0,Kolkata,West Bengal,UPI
+ORD-2025-000412,2025-10-18,CUST-025,Desk Lamp,Home & Living,4,3290,0.0,Pune,Maharashtra,UPI
+ORD-2025-000412,2025-10-18,CUST-025,Precision Pen Set,Stationery,1,490,0.1,Pune,Maharashtra,UPI
+ORD-2025-000413,2025-10-14,CUST-039,Daily SPF 50,Beauty,1,890,0.05,Delhi,Delhi,Wallet
+ORD-2025-000414,2025-10-22,CUST-008,AeroBook 14,Electronics,1,58990,0.0,Ahmedabad,Gujarat,Credit card
+ORD-2025-000415,2025-10-19,CUST-179,Aluminium Laptop Stand,Accessories,4,2790,0.1,Pune,Maharashtra,Net banking
+ORD-2025-000415,2025-10-19,CUST-179,Pulse Wireless Headphones,Electronics,4,7990,0.0,Pune,Maharashtra,Net banking
+ORD-2025-000415,2025-10-19,CUST-179,Everyday Backpack,Accessories,1,3290,0.1,Pune,Maharashtra,Net banking
+ORD-2025-000416,2025-10-26,CUST-083,Desk Lamp,Home & Living,4,3290,0.0,Delhi,Delhi,Credit card
+ORD-2025-000417,2025-10-20,CUST-161,4K Smart Monitor,Electronics,1,26990,0.05,Kolkata,West Bengal,Debit card
+ORD-2025-000417,2025-10-20,CUST-161,Canvas Tote,Apparel,2,790,0.1,Kolkata,West Bengal,Debit card
+ORD-2025-000417,2025-10-20,CUST-161,Pour-Over Coffee Set,Home & Living,2,3790,0.0,Kolkata,West Bengal,Debit card
+ORD-2025-000418,2025-10-07,CUST-124,Ceramic Mug Set,Home & Living,5,1290,0.05,Delhi,Delhi,UPI
+ORD-2025-000419,2025-10-20,CUST-112,Ceramic Mug Set,Home & Living,1,1290,0.1,Bengaluru,Karnataka,Wallet
+ORD-2025-000419,2025-10-20,CUST-112,Portable SSD 1TB,Electronics,1,8990,0.1,Bengaluru,Karnataka,Wallet
+ORD-2025-000420,2025-10-12,CUST-144,Pulse Wireless Headphones,Electronics,2,7990,0.0,Bengaluru,Karnataka,UPI
+ORD-2025-000420,2025-10-12,CUST-144,AeroBook 14,Electronics,2,58990,0.0,Bengaluru,Karnataka,UPI
+ORD-2025-000421,2025-10-19,CUST-107,Cotton Overshirt,Apparel,2,2490,0.1,Bengaluru,Karnataka,UPI
+ORD-2025-000422,2025-10-01,CUST-127,Pour-Over Coffee Set,Home & Living,2,3790,0.15,Ahmedabad,Gujarat,Net banking
+ORD-2025-000422,2025-10-01,CUST-127,AeroBook Pro,Electronics,1,84990,0.0,Ahmedabad,Gujarat,Net banking
+ORD-2025-000423,2025-10-06,CUST-134,Wireless Mouse,Accessories,1,1890,0.1,Mumbai,Maharashtra,UPI
+ORD-2025-000424,2025-10-17,CUST-100,Desk Lamp,Home & Living,1,3290,0.0,Pune,Maharashtra,Debit card
+ORD-2025-000425,2025-10-25,CUST-027,Performance Sneakers,Apparel,1,6490,0.1,Ahmedabad,Gujarat,Credit card
+ORD-2025-000426,2025-10-02,CUST-124,Portable SSD 1TB,Electronics,2,8990,0.15,Ahmedabad,Gujarat,Cash on delivery
+ORD-2025-000427,2025-10-10,CUST-009,Everyday Backpack,Accessories,1,3290,0.05,Kolkata,West Bengal,Net banking
+ORD-2025-000427,2025-10-10,CUST-009,Gentle Cleanser,Beauty,4,690,0.0,Kolkata,West Bengal,Net banking
+ORD-2025-000428,2025-10-26,CUST-104,USB-C Dock,Electronics,1,6990,0.0,Kolkata,West Bengal,Credit card
+ORD-2025-000428,2025-10-26,CUST-104,Wellness Journal,Stationery,1,590,0.1,Kolkata,West Bengal,Credit card
+ORD-2025-000429,2025-10-18,CUST-128,Precision Pen Set,Stationery,3,490,0.1,Mumbai,Maharashtra,Debit card
+ORD-2025-000429,2025-10-18,CUST-128,Wellness Journal,Stationery,1,590,0.1,Mumbai,Maharashtra,Debit card
+ORD-2025-000430,2025-11-08,CUST-048,Hydration Serum,Beauty,1,1490,,Chennai,Tamil Nadu,Cash on delivery
+ORD-2025-000431,2025-11-06,CUST-030,Wireless Mouse,Accessories,2,1890,0.05,Ahmedabad,Gujarat,Debit card
+ORD-2025-000431,2025-11-06,CUST-030,Travel Organizer,Accessories,3,1490,0.0,Ahmedabad,Gujarat,Debit card
+ORD-2025-000432,2025-11-10,CUST-042,Everyday Backpack,Accessories,1,3290,0.0,Bengaluru,Karnataka,Net banking
+ORD-2025-000433,2025-11-07,CUST-147,Hydration Serum,Beauty,3,1490,0.1,Hyderabad,Telangana,UPI
+ORD-2025-000434,2025-11-06,CUST-100,Mechanical Keyboard,Electronics,3,5490,0.1,Delhi,Delhi,UPI
+ORD-2025-000434,2025-11-06,CUST-100,Linen Bedding Set,Home & Living,1,8990,0.05,Delhi,Delhi,UPI
+ORD-2025-000435,2025-11-22,CUST-151,Performance Sneakers,Apparel,5,6490,0.0,Bengaluru,Karnataka,Credit card
+ORD-2025-000436,2025-11-30,CUST-089,Classic Crew Tee,Apparel,2,990,0.1,Hyderabad,Telangana,Debit card
+ORD-2025-000436,2025-11-30,CUST-089,Performance Sneakers,Apparel,3,6490,0.2,Hyderabad,Telangana,Debit card
+ORD-2025-000437,2025-11-17,CUST-064,Cotton Overshirt,Apparel,1,2490,0.05,Ahmedabad,Gujarat,Credit card
+ORD-2025-000437,2025-11-17,CUST-064,Classic Crew Tee,Apparel,1,990,0.0,Ahmedabad,Gujarat,Credit card
+ORD-2025-000438,2025-11-10,CUST-013,USB-C Dock,Electronics,3,6990,0.0,Pune,Maharashtra,Cash on delivery
+ORD-2025-000438,2025-11-10,CUST-013,Gentle Cleanser,Beauty,1,690,0.0,Pune,Maharashtra,Cash on delivery
+ORD-2025-000438,2025-11-10,CUST-013,Planner 2026,Stationery,5,790,0.0,Pune,Maharashtra,Cash on delivery
+ORD-2025-000439,2025-11-13,CUST-017,Mechanical Keyboard,Electronics,2,5490,0.0,Pune,Maharashtra,UPI
+ORD-2025-000440,2025-11-03,CUST-107,Classic Crew Tee,Apparel,1,990,0.0,Chennai,Tamil Nadu,UPI
+ORD-2025-000441,2025-11-20,CUST-166,Wellness Journal,Stationery,3,590,0.05,Kolkata,West Bengal,UPI
+ORD-2025-000442,2025-11-09,CUST-133,Wireless Mouse,Accessories,2,1890,0.05,Chennai,Tamil Nadu,Credit card
+ORD-2025-000443,2025-11-24,CUST-099,Portable SSD 1TB,Electronics,1,8990,0.0,Delhi,Delhi,Wallet
+ORD-2025-000443,2025-11-24,CUST-099,Travel Organizer,Accessories,5,1490,0.0,Delhi,Delhi,Wallet
+ORD-2025-000443,2025-11-24,CUST-099,Performance Sneakers,Apparel,2,6490,0.05,Delhi,Delhi,Wallet
+ORD-2025-000444,2025-11-29,CUST-158,Mechanical Keyboard,Electronics,2,5490,0.2,Mumbai,Maharashtra,UPI
+ORD-2025-000445,2025-11-30,CUST-120,Canvas Tote,Apparel,2,790,0.05,Ahmedabad,Gujarat,UPI
+ORD-2025-000446,2025-11-18,CUST-176,Daily SPF 50,Beauty,3,890,0.15,Ahmedabad,Gujarat,Credit card
+ORD-2025-000446,2025-11-18,CUST-176,Precision Pen Set,Stationery,1,490,0.1,Ahmedabad,Gujarat,Credit card
+ORD-2025-000447,2025-11-11,CUST-072,Wellness Journal,Stationery,4,590,0.2,Delhi,Delhi,Credit card
+ORD-2025-000448,2025-11-09,CUST-119,Planner 2026,Stationery,1,790,0.15,Ahmedabad,Gujarat,UPI
+ORD-2025-000449,2025-11-07,CUST-154,Gentle Cleanser,Beauty,3,690,0.0,Hyderabad,Telangana,UPI
+ORD-2025-000449,2025-11-07,CUST-154,USB-C Dock,Electronics,1,6990,0.0,Hyderabad,Telangana,UPI
+ORD-2025-000450,2025-11-20,CUST-076,Mechanical Keyboard,Electronics,1,5490,0.05,Ahmedabad,Gujarat,Net banking
+ORD-2025-000450,2025-11-20,CUST-076,Travel Organizer,Accessories,1,1490,0.05,Ahmedabad,Gujarat,Net banking
+ORD-2025-000451,2025-11-29,CUST-110,Linen Bedding Set,Home & Living,2,8990,0.05,Chennai,Tamil Nadu,UPI
+ORD-2025-000451,2025-11-29,CUST-110,Mechanical Keyboard,Electronics,4,5490,0.0,Chennai,Tamil Nadu,UPI
+ORD-2025-000452,2025-11-06,CUST-165,Daily SPF 50,Beauty,2,890,0.05,Delhi,Delhi,Net banking
+ORD-2025-000453,2025-11-05,CUST-061,Classic Crew Tee,Apparel,2,990,0.0,Pune,Maharashtra,UPI
+ORD-2025-000453,2025-11-05,CUST-061,AeroBook 14,Electronics,1,58990,0.1,Pune,Maharashtra,UPI
+ORD-2025-000453,2025-11-05,CUST-061,Wellness Journal,Stationery,5,590,0.15,Pune,Maharashtra,UPI
+ORD-2025-000454,2025-11-16,CUST-172,Hydration Serum,Beauty,1,1490,0.0,Pune,Maharashtra,Credit card
+ORD-2025-000454,2025-11-16,CUST-172,AeroBook Pro,Electronics,3,84990,0.0,Pune,Maharashtra,Credit card
+ORD-2025-000454,2025-11-16,CUST-172,Aluminium Laptop Stand,Accessories,2,2790,0.05,Pune,Maharashtra,Credit card
+ORD-2025-000455,2025-11-16,CUST-075,Classic Crew Tee,Apparel,1,990,0.1,Chennai,Tamil Nadu,Credit card
+ORD-2025-000455,2025-11-16,CUST-075,Travel Organizer,Accessories,2,1490,0.05,Chennai,Tamil Nadu,Credit card
+ORD-2025-000455,2025-11-16,CUST-075,Performance Sneakers,Apparel,4,6490,0.1,Chennai,Tamil Nadu,Credit card
+ORD-2025-000456,2025-11-02,CUST-044,Travel Organizer,Accessories,2,1490,0.0,Bengaluru,Karnataka,UPI
+ORD-2025-000457,2025-11-25,CUST-125,Pour-Over Coffee Set,Home & Living,3,3790,0.05,Ahmedabad,Gujarat,Credit card
+ORD-2025-000458,2025-11-21,CUST-092,Wellness Journal,Stationery,3,590,0.05,Bengaluru,Karnataka,Net banking
+ORD-2025-000459,2025-11-06,CUST-074,4K Smart Monitor,Electronics,1,26990,0.0,Chennai,Tamil Nadu,Credit card
+ORD-2025-000460,2025-11-04,CUST-116,Planner 2026,Stationery,2,790,0.0,Pune,Maharashtra,Credit card
+ORD-2025-000461,2025-11-18,CUST-131,Ceramic Mug Set,Home & Living,3,1290,0.0,Bengaluru,Karnataka,UPI
+ORD-2025-000462,2025-11-15,CUST-129,Linen Bedding Set,Home & Living,1,8990,0.0,Hyderabad,Telangana,Credit card
+ORD-2025-000463,2025-11-28,CUST-072,Gentle Cleanser,Beauty,1,690,0.05,Chennai,Tamil Nadu,UPI
+ORD-2025-000464,2025-11-02,CUST-045,Portable SSD 1TB,Electronics,1,8990,0.1,Pune,Maharashtra,Net banking
+ORD-2025-000464,2025-11-02,CUST-045,Noise-Cancel Earbuds,Electronics,2,4990,0.05,Pune,Maharashtra,Net banking
+ORD-2025-000464,2025-11-02,CUST-045,Pour-Over Coffee Set,Home & Living,1,3790,0.05,Pune,Maharashtra,Net banking
+ORD-2025-000465,2025-11-26,CUST-124,USB-C Dock,Electronics,1,6990,0.15,Kolkata,West Bengal,Credit card
+ORD-2025-000465,2025-11-26,CUST-124,Portable SSD 1TB,Electronics,4,8990,0.1,Kolkata,West Bengal,Credit card
+ORD-2025-000466,2025-11-05,CUST-036,AeroBook Pro,Electronics,1,84990,0.05,Ahmedabad,Gujarat,UPI
+ORD-2025-000466,2025-11-05,CUST-036,Cotton Overshirt,Apparel,5,2490,0.0,Ahmedabad,Gujarat,UPI
+ORD-2025-000467,2025-11-20,CUST-006,Travel Organizer,Accessories,1,1490,0.1,Chennai,Tamil Nadu,Debit card
+ORD-2025-000467,2025-11-20,CUST-006,Everyday Backpack,Accessories,1,3290,0.05,Chennai,Tamil Nadu,Debit card
+ORD-2025-000467,2025-11-20,CUST-006,Wellness Journal,Stationery,1,590,0.0,Chennai,Tamil Nadu,Debit card
+ORD-2025-000468,2025-11-08,CUST-129,4K Smart Monitor,Electronics,3,26990,0.0,Pune,Maharashtra,Credit card
+ORD-2025-000469,2025-11-12,CUST-061,Aluminium Laptop Stand,Accessories,2,2790,0.05,Ahmedabad,Gujarat,UPI
+ORD-2025-000469,2025-11-12,CUST-061,Portable SSD 1TB,Electronics,1,8990,0.1,Ahmedabad,Gujarat,UPI
+ORD-2025-000470,2025-11-19,CUST-036,Pour-Over Coffee Set,Home & Living,2,3790,0.0,Hyderabad,Telangana,Net banking
+ORD-2025-000471,2025-11-15,CUST-141,Performance Sneakers,Apparel,4,6490,0.0,Kolkata,West Bengal,Debit card
+ORD-2025-000471,2025-11-15,CUST-141,Daily SPF 50,Beauty,2,890,0.0,Kolkata,West Bengal,Debit card
+ORD-2025-000472,2025-11-17,CUST-026,Wellness Journal,Stationery,2,590,0.05,Delhi,Delhi,Credit card
+ORD-2025-000472,2025-11-17,CUST-026,Desk Lamp,Home & Living,1,3290,0.0,Delhi,Delhi,Credit card
+ORD-2025-000473,2025-12-01,CUST-160,4K Smart Monitor,Electronics,1,26990,0.1,Chennai,Tamil Nadu,Credit card
+ORD-2025-000473,2025-12-01,CUST-160,Everyday Backpack,Accessories,4,3290,0.0,Chennai,Tamil Nadu,Credit card
+ORD-2025-000474,2025-12-05,CUST-001,Everyday Backpack,Accessories,1,3290,0.0,Mumbai,Maharashtra,UPI
+ORD-2025-000474,2025-12-05,CUST-001,Classic Crew Tee,Apparel,5,990,0.1,Mumbai,Maharashtra,UPI
+ORD-2025-000475,2025-12-05,CUST-136,Canvas Tote,Apparel,2,790,0.05,Bengaluru,Karnataka,Debit card
+ORD-2025-000475,2025-12-05,CUST-136,Pour-Over Coffee Set,Home & Living,1,3790,0.0,Bengaluru,Karnataka,Debit card
+ORD-2025-000476,2025-12-22,CUST-071,Precision Pen Set,Stationery,2,490,0.1,Chennai,Tamil Nadu,Net banking
+ORD-2025-000476,2025-12-22,CUST-071,Everyday Backpack,Accessories,3,3290,0.05,Chennai,Tamil Nadu,Net banking
+ORD-2025-000477,2025-12-13,CUST-060,Wellness Journal,Stationery,1,590,0.0,Kolkata,West Bengal,UPI
+ORD-2025-000478,2025-12-28,CUST-025,Classic Crew Tee,Apparel,4,990,0.0,Ahmedabad,Gujarat,UPI
+ORD-2025-000479,2025-12-13,,Performance Sneakers,Apparel,4,6490,0.0,Pune,Maharashtra,UPI
+ORD-2025-000479,2025-12-13,CUST-023,Pour-Over Coffee Set,Home & Living,2,3790,0.0,Pune,Maharashtra,UPI
+ORD-2025-000480,2025-12-31,CUST-004,Pulse Wireless Headphones,Electronics,3,7990,0.0,Pune,Maharashtra,Wallet
+ORD-2025-000480,2025-12-31,CUST-004,Cotton Overshirt,Apparel,1,2490,0.05,Pune,Maharashtra,Wallet
+ORD-2025-000480,2025-12-31,CUST-004,Hydration Serum,Beauty,1,1490,0.05,Pune,Maharashtra,Wallet
+ORD-2025-000481,2025-12-07,CUST-095,Gentle Cleanser,Beauty,4,690,0.0,Chennai,Tamil Nadu,Credit card
+ORD-2025-000481,2025-12-07,CUST-095,Ceramic Mug Set,Home & Living,1,1290,0.0,Chennai,Tamil Nadu,Credit card
+ORD-2025-000482,2025-12-26,CUST-136,Travel Organizer,Accessories,2,1490,0.1,Bengaluru,Karnataka,Credit card
+ORD-2025-000483,2025-12-11,CUST-042,Planner 2026,Stationery,1,790,0.05,Mumbai,Maharashtra,Credit card
+ORD-2025-000483,2025-12-11,CUST-042,Cotton Overshirt,Apparel,3,2490,0.0,Mumbai,Maharashtra,Credit card
+ORD-2025-000484,2025-12-17,CUST-117,Wireless Mouse,Accessories,2,1890,0.0,Mumbai,Maharashtra,Debit card
+ORD-2025-000484,2025-12-17,CUST-117,Precision Pen Set,Stationery,4,490,0.15,Mumbai,Maharashtra,Debit card
+ORD-2025-000485,2025-12-29,CUST-111,Linen Bedding Set,Home & Living,1,8990,0.05,Chennai,Tamil Nadu,UPI
+ORD-2025-000486,2025-12-07,CUST-114,AeroBook 14,Electronics,1,58990,0.0,Ahmedabad,Gujarat,Net banking
+ORD-2025-000487,2025-12-04,CUST-049,Hydration Serum,Beauty,1,1490,0.0,Kolkata,West Bengal,UPI
+ORD-2025-000487,2025-12-04,CUST-049,Performance Sneakers,Apparel,1,6490,0.0,Kolkata,West Bengal,UPI
+ORD-2025-000488,2025-12-30,CUST-123,Performance Sneakers,Apparel,1,6490,0.0,Delhi,Delhi,Debit card
+ORD-2025-000489,2025-12-12,CUST-102,Wellness Journal,Stationery,2,590,0.0,Mumbai,Maharashtra,UPI
+ORD-2025-000489,2025-12-12,CUST-102,Canvas Tote,Apparel,3,790,0.0,Mumbai,Maharashtra,UPI
+ORD-2025-000490,2025-12-26,CUST-158,Planner 2026,Stationery,1,790,0.0,Ahmedabad,Gujarat,Credit card
+ORD-2025-000490,2025-12-26,CUST-158,Ceramic Mug Set,Home & Living,3,1290,0.05,Ahmedabad,Gujarat,Credit card
+ORD-2025-000491,2025-12-06,CUST-043,Wellness Journal,Stationery,3,590,0.05,Delhi,Delhi,Cash on delivery
+ORD-2025-000492,2025-12-24,CUST-034,Canvas Tote,Apparel,1,790,0.1,Chennai,Tamil Nadu,Net banking
+ORD-2025-000492,2025-12-24,CUST-034,Planner 2026,Stationery,2,790,0.0,Chennai,Tamil Nadu,Net banking
+ORD-2025-000493,2025-12-24,CUST-011,Everyday Backpack,Accessories,1,3290,0.0,Mumbai,Maharashtra,Debit card
+ORD-2025-000494,2025-12-08,CUST-122,Noise-Cancel Earbuds,Electronics,3,4990,0.0,Mumbai,Maharashtra,Net banking
+ORD-2025-000494,2025-12-08,CUST-122,Planner 2026,Stationery,3,790,0.0,Mumbai,Maharashtra,Net banking
+ORD-2025-000495,2025-12-04,CUST-080,Everyday Backpack,Accessories,3,3290,0.0,Mumbai,Maharashtra,Credit card
+ORD-2025-000495,2025-12-04,CUST-080,Mechanical Keyboard,Electronics,1,5490,0.05,Mumbai,Maharashtra,Credit card
+ORD-2025-000496,2025-12-30,CUST-101,Portable SSD 1TB,Electronics,4,8990,0.05,Bengaluru,Karnataka,Credit card
+ORD-2025-000497,2025-12-26,CUST-132,Linen Bedding Set,Home & Living,3,8990,0.0,Mumbai,Maharashtra,Credit card
+ORD-2025-000497,2025-12-26,CUST-132,Wireless Mouse,Accessories,3,1890,0.1,Mumbai,Maharashtra,Credit card
+ORD-2025-000497,2025-12-26,CUST-132,Performance Sneakers,Apparel,1,6490,0.0,Mumbai,Maharashtra,Credit card
+ORD-2025-000498,2025-12-18,CUST-007,Daily SPF 50,Beauty,5,890,0.1,Kolkata,West Bengal,UPI
+ORD-2025-000499,2025-12-27,CUST-170,Classic Crew Tee,Apparel,2,990,0.1,Hyderabad,Telangana,Debit card
+ORD-2025-000499,2025-12-27,CUST-170,Precision Pen Set,Stationery,2,490,0.0,Hyderabad,Telangana,Debit card
+ORD-2025-000499,2025-12-27,CUST-170,Desk Lamp,Home & Living,2,3290,0.05,Hyderabad,Telangana,Debit card
+ORD-2025-000500,2025-12-04,CUST-170,Ceramic Mug Set,Home & Living,2,1290,0.0,Bengaluru,Karnataka,UPI
+ORD-2025-000500,2025-12-04,CUST-170,AeroBook Pro,Electronics,4,84990,0.05,Bengaluru,Karnataka,UPI
+ORD-2025-000500,2025-12-04,CUST-170,Classic Crew Tee,Apparel,2,990,0.05,Bengaluru,Karnataka,UPI
+ORD-2025-000501,2025-12-25,CUST-079,AeroBook Pro,Electronics,4,84990,0.0,Ahmedabad,Gujarat,Debit card
+ORD-2025-000501,2025-12-25,CUST-079,Travel Organizer,Accessories,2,1490,0.0,Ahmedabad,Gujarat,Debit card
+ORD-2025-000502,2025-12-10,CUST-055,AeroBook Pro,Electronics,5,84990,0.1,Pune,Maharashtra,Net banking
+ORD-2025-000502,2025-12-10,CUST-055,Wellness Journal,Stationery,2,590,0.0,Pune,Maharashtra,Net banking
+ORD-2025-000503,2025-12-31,CUST-095,Classic Crew Tee,Apparel,1,990,0.05,Kolkata,West Bengal,Credit card
+ORD-2025-000503,2025-12-31,CUST-095,Pour-Over Coffee Set,Home & Living,3,3790,0.0,Kolkata,West Bengal,Credit card
+ORD-2025-000504,2025-12-22,CUST-146,Canvas Tote,Apparel,4,790,0.05,Delhi,Delhi,Cash on delivery
+ORD-2025-000505,2025-12-24,CUST-044,Gentle Cleanser,Beauty,3,690,0.0,Delhi,Delhi,UPI
+ORD-2025-000505,2025-12-24,CUST-044,Classic Crew Tee,Apparel,2,990,0.05,Delhi,Delhi,UPI
+ORD-2025-000506,2025-12-01,CUST-009,Gentle Cleanser,Beauty,2,690,0.05,Ahmedabad,Gujarat,Debit card
+ORD-2025-000506,2025-12-01,CUST-009,Performance Sneakers,Apparel,2,6490,0.0,Ahmedabad,Gujarat,Debit card
+ORD-2025-000507,2025-12-22,CUST-020,Portable SSD 1TB,Electronics,1,8990,0.0,Ahmedabad,Gujarat,Net banking
+ORD-2025-000507,2025-12-22,CUST-020,Travel Organizer,Accessories,1,1490,0.05,Ahmedabad,Gujarat,Net banking
+ORD-2025-000508,2025-12-15,CUST-176,Ceramic Mug Set,Home & Living,5,1290,0.1,Pune,Maharashtra,Net banking
+ORD-2025-000509,2025-12-02,CUST-103,USB-C Dock,Electronics,1,6990,0.0,Ahmedabad,Gujarat,Credit card
+ORD-2025-000510,2025-12-28,CUST-084,Hydration Serum,Beauty,4,1490,0.15,Bengaluru,Karnataka,Debit card
+ORD-2025-000511,2025-12-03,CUST-078,Gentle Cleanser,Beauty,1,690,0.05,Kolkata,West Bengal,UPI
+ORD-2025-000511,2025-12-03,CUST-078,4K Smart Monitor,Electronics,1,26990,0.05,Kolkata,West Bengal,UPI
+ORD-2025-000512,2025-12-12,CUST-150,Wireless Mouse,Accessories,3,1890,0.0,Kolkata,West Bengal,UPI
+ORD-2025-000512,2025-12-12,CUST-150,Performance Sneakers,Apparel,2,6490,0.15,Kolkata,West Bengal,UPI
+ORD-2025-000513,2025-12-01,CUST-018,Hydration Serum,Beauty,1,1490,0.1,Ahmedabad,Gujarat,UPI
+ORD-2025-000513,2025-12-01,CUST-018,Ceramic Mug Set,Home & Living,2,1290,0.1,Ahmedabad,Gujarat,UPI
+ORD-2025-000513,2025-12-01,CUST-018,AeroBook Pro,Electronics,2,84990,0.05,Ahmedabad,Gujarat,UPI
+ORD-2025-000514,2025-12-02,CUST-111,4K Smart Monitor,Electronics,1,26990,0.0,Ahmedabad,Gujarat,UPI
+ORD-2025-000515,2025-12-18,CUST-052,Linen Bedding Set,Home & Living,2,8990,0.05,Pune,Maharashtra,Cash on delivery
+ORD-2026-000516,2026-01-11,CUST-173,Pour-Over Coffee Set,Home & Living,1,3790,0.2,Ahmedabad,Gujarat,UPI
+ORD-2026-000516,2026-01-11,CUST-173,Mechanical Keyboard,Electronics,2,5490,0.05,Ahmedabad,Gujarat,UPI
+ORD-2026-000516,2026-01-11,CUST-173,Desk Lamp,Home & Living,1,3290,0.0,Ahmedabad,Gujarat,UPI
+ORD-2026-000517,2026-01-05,CUST-055,Pulse Wireless Headphones,Electronics,1,7990,0.15,Chennai,Tamil Nadu,UPI
+ORD-2026-000517,2026-01-05,CUST-055,Aluminium Laptop Stand,Accessories,2,2790,0.05,Chennai,Tamil Nadu,UPI
+ORD-2026-000518,2026-01-19,CUST-049,Travel Organizer,Accessories,1,1490,0.1,Delhi,Delhi,UPI
+ORD-2026-000518,2026-01-19,CUST-049,4K Smart Monitor,Electronics,2,26990,0.05,Delhi,Delhi,UPI
+ORD-2026-000519,2026-01-01,CUST-098,AeroBook 14,Electronics,2,58990,0.05,Mumbai,Maharashtra,Debit card
+ORD-2026-000519,2026-01-01,CUST-098,Wireless Mouse,Accessories,1,1890,0.0,Mumbai,Maharashtra,Debit card
+ORD-2026-000520,2026-01-23,CUST-160,Hydration Serum,Beauty,1,1490,0.0,Mumbai,Maharashtra,UPI
+ORD-2026-000521,2026-01-11,CUST-177,AeroBook Pro,Electronics,3,84990,0.0,Ahmedabad,Gujarat,Net banking
+ORD-2026-000521,2026-01-11,CUST-177,Linen Bedding Set,Home & Living,4,8990,0.1,Ahmedabad,Gujarat,Net banking
+ORD-2026-000522,2026-01-19,CUST-058,AeroBook 14,Electronics,1,58990,0.05,Hyderabad,Telangana,Credit card
+ORD-2026-000522,2026-01-19,CUST-058,Classic Crew Tee,Apparel,1,990,0.1,Hyderabad,Telangana,Credit card
+ORD-2026-000523,2026-01-15,CUST-118,Pulse Wireless Headphones,Electronics,3,7990,0.15,Hyderabad,Telangana,UPI
+ORD-2026-000524,2026-01-07,CUST-100,Daily SPF 50,Beauty,1,890,0.05,Bengaluru,Karnataka,Debit card
+ORD-2026-000525,2026-01-28,CUST-009,Travel Organizer,Accessories,1,1490,0.0,Kolkata,West Bengal,UPI
+ORD-2026-000526,2026-01-10,CUST-021,Mechanical Keyboard,Electronics,1,5490,0.0,Delhi,Delhi,Cash on delivery
+ORD-2026-000527,2026-01-29,CUST-014,Everyday Backpack,Accessories,1,3290,0.05,Hyderabad,Telangana,Debit card
+ORD-2026-000527,2026-01-29,CUST-014,Desk Lamp,Home & Living,1,3290,0.1,Hyderabad,Telangana,Debit card
+ORD-2026-000527,2026-01-29,CUST-014,Planner 2026,Stationery,3,790,0.05,Hyderabad,Telangana,Debit card
+ORD-2026-000528,2026-01-23,CUST-056,Cotton Overshirt,Apparel,3,2490,0.1,Hyderabad,Telangana,Cash on delivery
+ORD-2026-000529,2026-01-17,CUST-100,Mechanical Keyboard,Electronics,2,5490,0.05,Hyderabad,Telangana,Credit card
+ORD-2026-000530,2026-01-23,CUST-008,Pour-Over Coffee Set,Home & Living,4,3790,0.0,Chennai,Tamil Nadu,Cash on delivery
+ORD-2026-000531,2026-01-31,CUST-131,Wellness Journal,Stationery,2,590,0.2,Pune,Maharashtra,Credit card
+ORD-2026-000531,2026-01-31,CUST-131,Planner 2026,Stationery,2,790,0.0,Pune,Maharashtra,Credit card
+ORD-2026-000531,2026-01-31,CUST-131,Daily SPF 50,Beauty,5,890,0.05,Pune,Maharashtra,Credit card
+ORD-2026-000532,2026-01-31,CUST-084,Precision Pen Set,Stationery,2,490,0.1,Chennai,Tamil Nadu,Debit card
+ORD-2026-000532,2026-01-31,CUST-084,Wellness Journal,Stationery,3,590,0.1,Chennai,Tamil Nadu,Debit card
+ORD-2026-000532,2026-01-31,CUST-084,AeroBook 14,Electronics,2,58990,0.1,Chennai,Tamil Nadu,Debit card
+ORD-2026-000533,2026-01-05,CUST-050,Cotton Overshirt,Apparel,2,2490,0.05,Hyderabad,Telangana,Credit card
+ORD-2026-000534,2026-01-18,CUST-062,Classic Crew Tee,Apparel,4,990,0.05,Delhi,Delhi,Debit card
+ORD-2026-000535,2026-01-13,CUST-172,Pulse Wireless Headphones,Electronics,2,7990,0.1,Delhi,Delhi,Debit card
+ORD-2026-000535,2026-01-13,CUST-172,AeroBook Pro,Electronics,1,84990,0.0,Delhi,Delhi,Debit card
+ORD-2026-000536,2026-01-16,CUST-109,Linen Bedding Set,Home & Living,4,8990,0.0,Bengaluru,Karnataka,Wallet
+ORD-2026-000537,2026-01-15,CUST-034,Mechanical Keyboard,Electronics,1,5490,0.0,Chennai,Tamil Nadu,UPI
+ORD-2026-000537,2026-01-15,CUST-034,Linen Bedding Set,Home & Living,3,8990,0.05,Chennai,Tamil Nadu,UPI
+ORD-2026-000537,2026-01-15,CUST-034,4K Smart Monitor,Electronics,2,26990,0.0,Chennai,Tamil Nadu,UPI
+ORD-2026-000538,2026-01-23,CUST-096,Performance Sneakers,Apparel,3,6490,,Bengaluru,Karnataka,Net banking
+ORD-2026-000539,2026-01-08,CUST-060,USB-C Dock,Electronics,3,6990,0.05,Hyderabad,Telangana,Debit card
+ORD-2026-000540,2026-01-18,CUST-029,Daily SPF 50,Beauty,3,890,0.1,Kolkata,West Bengal,Credit card
+ORD-2026-000540,2026-01-18,CUST-029,Pour-Over Coffee Set,Home & Living,2,3790,0.15,Kolkata,West Bengal,Credit card
+ORD-2026-000540,2026-01-18,CUST-029,Desk Lamp,Home & Living,3,3290,0.05,Kolkata,West Bengal,Credit card
+ORD-2026-000541,2026-01-15,CUST-150,4K Smart Monitor,Electronics,4,26990,0.1,Pune,Maharashtra,Net banking
+ORD-2026-000541,2026-01-15,CUST-150,Cotton Overshirt,Apparel,5,2490,0.0,Pune,Maharashtra,Net banking
+ORD-2026-000542,2026-01-15,CUST-160,Pulse Wireless Headphones,Electronics,1,7990,0.1,Hyderabad,Telangana,Debit card
+ORD-2026-000543,2026-01-29,CUST-054,Wellness Journal,Stationery,2,590,0.0,Bengaluru,Karnataka,Credit card
+ORD-2026-000544,2026-01-24,CUST-092,Planner 2026,Stationery,1,790,0.0,Chennai,Tamil Nadu,Debit card
+ORD-2026-000545,2026-01-08,CUST-122,4K Smart Monitor,Electronics,2,26990,0.05,Pune,Maharashtra,UPI
+ORD-2026-000546,2026-01-11,CUST-030,Linen Bedding Set,Home & Living,2,8990,0.0,Pune,Maharashtra,Net banking
+ORD-2026-000546,2026-01-11,CUST-030,Cotton Overshirt,Apparel,1,2490,0.05,Pune,Maharashtra,Net banking
+ORD-2026-000546,2026-01-11,CUST-030,Wireless Mouse,Accessories,2,1890,0.15,Pune,Maharashtra,Net banking
+ORD-2026-000547,2026-01-20,CUST-012,Planner 2026,Stationery,3,790,0.1,Hyderabad,Telangana,UPI
+ORD-2026-000547,2026-01-20,CUST-012,Wellness Journal,Stationery,4,590,0.15,Hyderabad,Telangana,UPI
+ORD-2026-000547,2026-01-20,CUST-012,Desk Lamp,Home & Living,1,3290,0.2,Hyderabad,Telangana,UPI
+ORD-2026-000548,2026-01-29,CUST-024,Wellness Journal,Stationery,2,590,0.0,Delhi,Delhi,Credit card
+ORD-2026-000548,2026-01-29,CUST-024,Desk Lamp,Home & Living,1,3290,0.15,Delhi,Delhi,Credit card
+ORD-2026-000549,2026-01-12,CUST-159,Canvas Tote,Apparel,3,790,0.05,Hyderabad,Telangana,Credit card
+ORD-2026-000550,2026-01-30,CUST-113,Performance Sneakers,Apparel,2,6490,0.1,Ahmedabad,Gujarat,Credit card
+ORD-2026-000551,2026-01-16,CUST-168,Gentle Cleanser,Beauty,1,690,0.0,Delhi,Delhi,UPI
+ORD-2026-000552,2026-01-11,CUST-042,4K Smart Monitor,Electronics,2,26990,0.15,Hyderabad,Telangana,UPI
+ORD-2026-000552,2026-01-11,CUST-042,Canvas Tote,Apparel,2,790,0.0,Hyderabad,Telangana,UPI
+ORD-2026-000553,2026-01-22,CUST-035,Pour-Over Coffee Set,Home & Living,4,3790,0.05,Mumbai,Maharashtra,Wallet
+ORD-2026-000554,2026-01-26,CUST-108,Planner 2026,Stationery,4,790,0.1,Chennai,Tamil Nadu,UPI
+ORD-2026-000555,2026-01-08,CUST-145,Daily SPF 50,Beauty,1,890,0.1,Bengaluru,Karnataka,Debit card
+ORD-2026-000556,2026-01-17,CUST-153,USB-C Dock,Electronics,2,6990,0.15,Chennai,Tamil Nadu,Debit card
+ORD-2026-000556,2026-01-17,CUST-153,AeroBook 14,Electronics,2,58990,0.15,Chennai,Tamil Nadu,Debit card
+ORD-2026-000557,2026-01-20,CUST-088,Everyday Backpack,Accessories,1,3290,0.0,Kolkata,West Bengal,UPI
+ORD-2026-000558,2026-01-12,CUST-014,Canvas Tote,Apparel,1,790,0.0,Kolkata,West Bengal,UPI
+ORD-2026-000559,2026-02-27,CUST-017,Wellness Journal,Stationery,2,590,0.15,Pune,Maharashtra,UPI
+ORD-2026-000559,2026-02-27,CUST-017,Classic Crew Tee,Apparel,2,990,0.1,Pune,Maharashtra,UPI
+ORD-2026-000560,2026-02-25,CUST-093,Gentle Cleanser,Beauty,2,690,0.1,Kolkata,West Bengal,UPI
+ORD-2026-000560,2026-02-25,CUST-093,AeroBook Pro,Electronics,2,84990,0.1,Kolkata,West Bengal,UPI
+ORD-2026-000561,2026-02-03,CUST-161,Noise-Cancel Earbuds,Electronics,1,4990,0.0,Delhi,Delhi,Net banking
+ORD-2026-000562,2026-02-18,CUST-116,Travel Organizer,Accessories,1,1490,0.05,Kolkata,West Bengal,Net banking
+ORD-2026-000562,2026-02-18,CUST-116,4K Smart Monitor,Electronics,2,26990,0.05,Kolkata,West Bengal,Net banking
+ORD-2026-000562,2026-02-18,CUST-116,Canvas Tote,Apparel,1,790,0.05,Kolkata,West Bengal,Net banking
+ORD-2026-000563,2026-02-02,CUST-004,USB-C Dock,Electronics,1,6990,0.2,Pune,Maharashtra,Credit card
+ORD-2026-000564,2026-02-04,CUST-011,Canvas Tote,Apparel,5,790,0.05,Kolkata,West Bengal,UPI
+ORD-2026-000565,2026-02-11,CUST-086,Noise-Cancel Earbuds,Electronics,5,4990,0.05,Ahmedabad,Gujarat,UPI
+ORD-2026-000566,2026-02-18,CUST-030,Everyday Backpack,Accessories,1,3290,0.15,Ahmedabad,Gujarat,UPI
+ORD-2026-000566,2026-02-18,CUST-030,Noise-Cancel Earbuds,Electronics,1,4990,0.05,Ahmedabad,Gujarat,UPI
+ORD-2026-000567,2026-02-14,CUST-060,Performance Sneakers,Apparel,1,6490,0.1,Delhi,Delhi,Net banking
+ORD-2026-000568,2026-02-21,CUST-091,Cotton Overshirt,Apparel,1,2490,0.0,Kolkata,West Bengal,Debit card
+ORD-2026-000569,2026-02-28,CUST-171,AeroBook 14,Electronics,1,58990,0.05,Ahmedabad,Gujarat,Credit card
+ORD-2026-000570,2026-02-20,CUST-104,AeroBook Pro,Electronics,1,84990,0.0,Chennai,Tamil Nadu,Cash on delivery
+ORD-2026-000571,2026-02-24,CUST-092,Performance Sneakers,Apparel,2,6490,0.1,Mumbai,Maharashtra,UPI
+ORD-2026-000572,2026-02-17,CUST-177,Wireless Mouse,Accessories,4,1890,0.05,Chennai,Tamil Nadu,UPI
+ORD-2026-000572,2026-02-17,CUST-177,Ceramic Mug Set,Home & Living,4,1290,0.05,Chennai,Tamil Nadu,UPI
+ORD-2026-000573,2026-02-04,CUST-159,Performance Sneakers,Apparel,1,6490,0.05,Delhi,Delhi,UPI
+ORD-2026-000573,2026-02-04,CUST-159,AeroBook 14,Electronics,2,58990,0.05,Delhi,Delhi,UPI
+ORD-2026-000573,2026-02-04,CUST-159,Classic Crew Tee,Apparel,4,990,0.0,Delhi,Delhi,UPI
+ORD-2026-000574,2026-02-25,CUST-133,4K Smart Monitor,Electronics,5,26990,0.2,Ahmedabad,Gujarat,UPI
+ORD-2026-000575,2026-02-23,CUST-075,Mechanical Keyboard,Electronics,4,5490,0.15,Mumbai,Maharashtra,Credit card
+ORD-2026-000575,2026-02-23,CUST-075,Portable SSD 1TB,Electronics,2,8990,0.0,Mumbai,Maharashtra,Credit card
+ORD-2026-000576,2026-02-11,CUST-017,Wireless Mouse,Accessories,1,1890,0.0,Bengaluru,Karnataka,Debit card
+ORD-2026-000577,2026-02-08,CUST-125,AeroBook 14,Electronics,1,58990,0.0,Hyderabad,Telangana,Net banking
+ORD-2026-000578,2026-02-08,CUST-074,USB-C Dock,Electronics,3,6990,0.05,Hyderabad,Telangana,Net banking
+ORD-2026-000578,2026-02-08,CUST-074,Travel Organizer,Accessories,1,1490,0.0,Hyderabad,Telangana,Net banking
+ORD-2026-000579,2026-02-28,CUST-092,AeroBook 14,Electronics,2,58990,0.1,Pune,Maharashtra,Wallet
+ORD-2026-000579,2026-02-28,CUST-092,Aluminium Laptop Stand,Accessories,1,2790,0.0,Pune,Maharashtra,Wallet
+ORD-2026-000580,2026-02-17,CUST-010,Mechanical Keyboard,Electronics,1,5490,0.0,Chennai,Tamil Nadu,UPI
+ORD-2026-000581,2026-02-13,CUST-054,4K Smart Monitor,Electronics,2,26990,0.0,Kolkata,West Bengal,Credit card
+ORD-2026-000581,2026-02-13,CUST-054,Wireless Mouse,Accessories,2,1890,0.0,Kolkata,West Bengal,Credit card
+ORD-2026-000582,2026-02-10,CUST-002,Aluminium Laptop Stand,Accessories,2,2790,0.05,Mumbai,Maharashtra,UPI
+ORD-2026-000582,2026-02-10,CUST-002,Daily SPF 50,Beauty,3,890,0.1,Mumbai,Maharashtra,UPI
+ORD-2026-000583,2026-02-21,CUST-032,Gentle Cleanser,Beauty,1,690,0.0,Ahmedabad,Gujarat,Credit card
+ORD-2026-000583,2026-02-21,CUST-032,Wellness Journal,Stationery,2,590,0.05,Ahmedabad,Gujarat,Credit card
+ORD-2026-000583,2026-02-21,CUST-032,Precision Pen Set,Stationery,3,490,0.1,Ahmedabad,Gujarat,Credit card
+ORD-2026-000584,2026-02-21,CUST-112,Performance Sneakers,Apparel,4,6490,0.0,Hyderabad,Telangana,Debit card
+ORD-2026-000585,2026-02-04,CUST-145,Noise-Cancel Earbuds,Electronics,1,4990,0.0,Delhi,Delhi,Wallet
+ORD-2026-000585,2026-02-04,CUST-145,Cotton Overshirt,Apparel,1,2490,0.1,Delhi,Delhi,Wallet
+ORD-2026-000586,2026-02-23,CUST-094,Everyday Backpack,Accessories,1,3290,0.05,Mumbai,Maharashtra,Net banking
+ORD-2026-000586,2026-02-23,CUST-094,Noise-Cancel Earbuds,Electronics,3,4990,0.1,Mumbai,Maharashtra,Net banking
+ORD-2026-000587,2026-02-28,CUST-006,Ceramic Mug Set,Home & Living,1,1290,0.05,Chennai,Tamil Nadu,Net banking
+ORD-2026-000588,2026-02-24,CUST-020,Canvas Tote,Apparel,2,790,0.0,Bengaluru,Karnataka,Wallet
+ORD-2026-000588,2026-02-24,CUST-020,Hydration Serum,Beauty,5,1490,0.1,Bengaluru,Karnataka,Wallet
+ORD-2026-000589,2026-02-03,CUST-133,Linen Bedding Set,Home & Living,1,8990,0.1,Pune,Maharashtra,Wallet
+ORD-2026-000590,2026-02-09,CUST-119,Aluminium Laptop Stand,Accessories,2,2790,0.15,Delhi,Delhi,UPI
+ORD-2026-000590,2026-02-09,CUST-119,Noise-Cancel Earbuds,Electronics,3,4990,0.1,Delhi,Delhi,UPI
+ORD-2026-000591,2026-02-02,CUST-119,Precision Pen Set,Stationery,2,490,0.0,Pune,Maharashtra,Debit card
+ORD-2026-000592,2026-02-15,CUST-049,Cotton Overshirt,Apparel,1,2490,0.05,Hyderabad,Telangana,UPI
+ORD-2026-000593,2026-02-15,CUST-078,Mechanical Keyboard,Electronics,2,5490,0.0,Chennai,Tamil Nadu,UPI
+ORD-2026-000593,2026-02-15,CUST-078,Portable SSD 1TB,Electronics,1,8990,0.1,Chennai,Tamil Nadu,UPI
+ORD-2026-000594,2026-02-06,CUST-093,Hydration Serum,Beauty,2,1490,0.2,Chennai,Tamil Nadu,Debit card
+ORD-2026-000594,2026-02-06,CUST-093,Pour-Over Coffee Set,Home & Living,1,3790,0.1,Chennai,Tamil Nadu,Debit card
+ORD-2026-000595,2026-02-22,CUST-102,AeroBook Pro,Electronics,1,84990,0.05,Ahmedabad,Gujarat,UPI
+ORD-2026-000596,2026-02-28,CUST-101,Hydration Serum,Beauty,1,1490,0.05,Chennai,Tamil Nadu,Cash on delivery
+ORD-2026-000597,2026-02-10,CUST-104,Linen Bedding Set,Home & Living,2,8990,0.05,Ahmedabad,Gujarat,Credit card
+ORD-2026-000597,2026-02-10,CUST-104,Ceramic Mug Set,Home & Living,3,1290,0.05,Ahmedabad,Gujarat,Credit card
+ORD-2026-000598,2026-02-16,CUST-022,Precision Pen Set,Stationery,2,490,0.0,Mumbai,Maharashtra,Credit card
+ORD-2026-000598,2026-02-16,CUST-022,Portable SSD 1TB,Electronics,1,8990,0.2,Mumbai,Maharashtra,Credit card
+ORD-2026-000599,2026-02-04,CUST-084,Linen Bedding Set,Home & Living,3,8990,0.1,Delhi,Delhi,UPI
+ORD-2026-000600,2026-02-14,CUST-031,Linen Bedding Set,Home & Living,1,8990,0.0,Delhi,Delhi,Debit card
+ORD-2026-000601,2026-02-26,CUST-093,Pour-Over Coffee Set,Home & Living,2,3790,0.1,Kolkata,West Bengal,UPI
+ORD-2026-000601,2026-02-26,CUST-093,USB-C Dock,Electronics,1,6990,0.1,Kolkata,West Bengal,UPI
+ORD-2026-000601,2026-02-26,CUST-093,Performance Sneakers,Apparel,2,6490,0.05,Kolkata,West Bengal,UPI
+ORD-2026-000602,2026-03-14,CUST-157,Hydration Serum,Beauty,3,1490,0.05,Kolkata,West Bengal,Debit card
+ORD-2026-000602,2026-03-14,CUST-157,Aluminium Laptop Stand,Accessories,2,2790,0.1,Kolkata,West Bengal,Debit card
+ORD-2026-000603,2026-03-30,CUST-158,Wireless Mouse,Accessories,3,1890,0.05,Hyderabad,Telangana,Debit card
+ORD-2026-000604,2026-03-06,CUST-146,Precision Pen Set,Stationery,2,490,0.15,Kolkata,West Bengal,Credit card
+ORD-2026-000605,2026-03-31,CUST-116,Pulse Wireless Headphones,Electronics,3,7990,0.15,Chennai,Tamil Nadu,Cash on delivery
+ORD-2026-000605,2026-03-31,CUST-116,Pour-Over Coffee Set,Home & Living,2,3790,0.1,Chennai,Tamil Nadu,Cash on delivery
+ORD-2026-000606,2026-03-07,CUST-118,Precision Pen Set,Stationery,1,490,0.0,Delhi,Delhi,UPI
+ORD-2026-000607,2026-03-21,CUST-152,Canvas Tote,Apparel,2,790,0.1,Kolkata,West Bengal,Debit card
+ORD-2026-000608,2026-03-20,CUST-099,Ceramic Mug Set,Home & Living,1,1290,0.0,Mumbai,Maharashtra,Credit card
+ORD-2026-000609,2026-03-08,CUST-003,Performance Sneakers,Apparel,2,6490,0.1,Delhi,Delhi,Credit card
+ORD-2026-000610,2026-03-17,CUST-171,Ceramic Mug Set,Home & Living,3,1290,0.0,Hyderabad,Telangana,Credit card
+ORD-2026-000611,2026-03-12,CUST-114,Pour-Over Coffee Set,Home & Living,1,3790,0.05,Ahmedabad,Gujarat,UPI
+ORD-2026-000611,2026-03-12,CUST-114,Performance Sneakers,Apparel,2,6490,0.05,Ahmedabad,Gujarat,UPI
+ORD-2026-000612,2026-03-28,CUST-080,Travel Organizer,Accessories,3,1490,,Ahmedabad,Gujarat,Debit card
+ORD-2026-000612,2026-03-28,CUST-080,Performance Sneakers,Apparel,1,6490,0.1,Ahmedabad,Gujarat,Debit card
+ORD-2026-000613,2026-03-29,CUST-027,Performance Sneakers,Apparel,1,6490,0.0,Hyderabad,Telangana,UPI
+ORD-2026-000613,2026-03-29,CUST-027,Noise-Cancel Earbuds,Electronics,2,4990,0.15,Hyderabad,Telangana,UPI
+ORD-2026-000614,2026-03-23,CUST-014,Desk Lamp,Home & Living,1,3290,0.1,Mumbai,Maharashtra,Debit card
+ORD-2026-000614,2026-03-23,CUST-014,Aluminium Laptop Stand,Accessories,2,2790,0.0,Mumbai,Maharashtra,Debit card
+ORD-2026-000614,2026-03-23,CUST-014,Wellness Journal,Stationery,1,590,0.15,Mumbai,Maharashtra,Debit card
+ORD-2026-000615,2026-03-31,CUST-040,Wellness Journal,Stationery,2,590,0.05,Delhi,Delhi,Debit card
+ORD-2026-000616,2026-03-19,CUST-069,Performance Sneakers,Apparel,3,6490,0.15,Bengaluru,Karnataka,Wallet
+ORD-2026-000616,2026-03-19,CUST-069,USB-C Dock,Electronics,1,6990,0.1,Bengaluru,Karnataka,Wallet
+ORD-2026-000617,2026-03-05,CUST-079,4K Smart Monitor,Electronics,2,26990,0.0,Ahmedabad,Gujarat,Credit card
+ORD-2026-000617,2026-03-05,CUST-079,Ceramic Mug Set,Home & Living,2,1290,0.05,Ahmedabad,Gujarat,Credit card
+ORD-2026-000618,2026-03-26,CUST-047,Hydration Serum,Beauty,1,1490,0.0,Chennai,Tamil Nadu,Credit card
+ORD-2026-000619,2026-03-01,CUST-094,Portable SSD 1TB,Electronics,3,8990,0.05,Hyderabad,Telangana,UPI
+ORD-2026-000619,2026-03-01,CUST-094,Pour-Over Coffee Set,Home & Living,3,3790,0.05,Hyderabad,Telangana,UPI
+ORD-2026-000620,2026-03-12,CUST-066,Travel Organizer,Accessories,1,1490,0.2,Bengaluru,Karnataka,Credit card
+ORD-2026-000620,2026-03-12,CUST-066,Wellness Journal,Stationery,4,590,0.15,Bengaluru,Karnataka,Credit card
+ORD-2026-000621,2026-03-09,CUST-145,Pour-Over Coffee Set,Home & Living,5,3790,0.15,Pune,Maharashtra,Cash on delivery
+ORD-2026-000622,2026-03-21,CUST-078,Hydration Serum,Beauty,2,1490,0.15,Ahmedabad,Gujarat,Cash on delivery
+ORD-2026-000622,2026-03-21,CUST-078,AeroBook 14,Electronics,3,58990,0.0,Ahmedabad,Gujarat,Cash on delivery
+ORD-2026-000622,2026-03-21,CUST-078,Daily SPF 50,Beauty,3,890,0.0,Ahmedabad,Gujarat,Cash on delivery
+ORD-2026-000623,2026-03-29,CUST-124,Linen Bedding Set,Home & Living,3,8990,0.0,Hyderabad,Telangana,Debit card
+ORD-2026-000623,2026-03-29,CUST-124,4K Smart Monitor,Electronics,1,26990,0.0,Hyderabad,Telangana,Debit card
+ORD-2026-000624,2026-03-16,CUST-047,Cotton Overshirt,Apparel,1,2490,0.05,Bengaluru,Karnataka,Credit card
+ORD-2026-000625,2026-03-04,CUST-038,Everyday Backpack,Accessories,3,3290,0.0,Hyderabad,Telangana,UPI
+ORD-2026-000625,2026-03-04,CUST-038,Desk Lamp,Home & Living,2,3290,0.0,Hyderabad,Telangana,UPI
+ORD-2026-000626,2026-03-10,CUST-113,Cotton Overshirt,Apparel,4,2490,0.0,Mumbai,Maharashtra,Credit card
+ORD-2026-000626,2026-03-10,CUST-113,Pulse Wireless Headphones,Electronics,2,7990,0.0,Mumbai,Maharashtra,Credit card
+ORD-2026-000627,2026-03-30,CUST-124,AeroBook Pro,Electronics,2,84990,0.1,Mumbai,Maharashtra,Credit card
+ORD-2026-000627,2026-03-30,CUST-124,Performance Sneakers,Apparel,4,6490,0.0,Mumbai,Maharashtra,Credit card
+ORD-2026-000628,2026-03-11,CUST-120,Canvas Tote,Apparel,2,790,0.0,Kolkata,West Bengal,UPI
+ORD-2026-000629,2026-03-10,CUST-152,Mechanical Keyboard,Electronics,3,5490,0.0,Delhi,Delhi,Credit card
+ORD-2026-000630,2026-03-11,CUST-004,Noise-Cancel Earbuds,Electronics,3,4990,0.0,Delhi,Delhi,Wallet
+ORD-2026-000631,2026-03-29,CUST-078,Portable SSD 1TB,Electronics,1,8990,0.0,Kolkata,West Bengal,Net banking
+ORD-2026-000631,2026-03-29,CUST-078,Cotton Overshirt,Apparel,1,2490,0.1,Kolkata,West Bengal,Net banking
+ORD-2026-000632,2026-03-01,CUST-030,AeroBook Pro,Electronics,2,84990,0.1,Delhi,Delhi,Credit card
+ORD-2026-000633,2026-03-03,CUST-167,Aluminium Laptop Stand,Accessories,2,2790,0.1,Hyderabad,Telangana,Debit card
+ORD-2026-000634,2026-03-05,CUST-073,Classic Crew Tee,Apparel,3,990,0.0,Delhi,Delhi,Credit card
+ORD-2026-000634,2026-03-05,CUST-073,Gentle Cleanser,Beauty,1,690,0.05,Delhi,Delhi,Credit card
+ORD-2026-000635,2026-03-10,CUST-035,Gentle Cleanser,Beauty,3,690,0.0,Ahmedabad,Gujarat,UPI
+ORD-2026-000636,2026-03-23,CUST-003,AeroBook 14,Electronics,2,58990,0.05,Ahmedabad,Gujarat,UPI
+ORD-2026-000636,2026-03-23,CUST-003,Daily SPF 50,Beauty,1,890,0.1,Ahmedabad,Gujarat,UPI
+ORD-2026-000636,2026-03-23,CUST-003,Classic Crew Tee,Apparel,1,990,0.0,Ahmedabad,Gujarat,UPI
+ORD-2026-000637,2026-03-29,CUST-020,Ceramic Mug Set,Home & Living,2,1290,0.1,Hyderabad,Telangana,UPI
+ORD-2026-000638,2026-03-11,CUST-123,Cotton Overshirt,Apparel,1,2490,0.0,Mumbai,Maharashtra,UPI
+ORD-2026-000639,2026-03-11,CUST-020,Precision Pen Set,Stationery,1,490,0.15,Hyderabad,Telangana,UPI
+ORD-2026-000639,2026-03-11,CUST-020,Noise-Cancel Earbuds,Electronics,1,4990,0.2,Hyderabad,Telangana,UPI
+ORD-2026-000640,2026-03-25,CUST-137,Gentle Cleanser,Beauty,2,690,0.05,Chennai,Tamil Nadu,Net banking
+ORD-2026-000641,2026-03-16,CUST-065,Classic Crew Tee,Apparel,3,990,0.1,,,UPI
+ORD-2026-000642,2026-03-16,CUST-048,Mechanical Keyboard,Electronics,3,5490,0.0,Chennai,Tamil Nadu,UPI
+ORD-2026-000642,2026-03-16,CUST-048,Portable SSD 1TB,Electronics,1,8990,0.1,Chennai,Tamil Nadu,UPI
+ORD-2026-000642,2026-03-16,CUST-048,Precision Pen Set,Stationery,4,490,0.2,Chennai,Tamil Nadu,UPI
+ORD-2026-000643,2026-03-31,CUST-130,Portable SSD 1TB,Electronics,1,8990,0.05,Pune,Maharashtra,Credit card
+ORD-2026-000644,2026-03-13,CUST-059,Precision Pen Set,Stationery,2,490,0.05,Chennai,Tamil Nadu,UPI
+ORD-2026-000645,2026-04-01,CUST-034,Performance Sneakers,Apparel,1,6490,0.0,Mumbai,Maharashtra,Credit card
+ORD-2026-000645,2026-04-01,CUST-034,Noise-Cancel Earbuds,Electronics,2,4990,0.0,Mumbai,Maharashtra,Credit card
+ORD-2026-000646,2026-04-01,CUST-136,Wireless Mouse,Accessories,3,1890,0.0,Chennai,Tamil Nadu,Wallet
+ORD-2026-000647,2026-04-06,CUST-063,Pulse Wireless Headphones,Electronics,3,7990,0.0,Chennai,Tamil Nadu,Cash on delivery
+ORD-2026-000648,2026-04-20,CUST-115,Linen Bedding Set,Home & Living,2,8990,0.05,Mumbai,Maharashtra,UPI
+ORD-2026-000649,2026-04-20,CUST-115,Linen Bedding Set,Home & Living,4,8990,0.05,Bengaluru,Karnataka,UPI
+ORD-2026-000650,2026-04-11,CUST-104,Performance Sneakers,Apparel,2,6490,0.0,Ahmedabad,Gujarat,Cash on delivery
+ORD-2026-000650,2026-04-11,CUST-104,AeroBook Pro,Electronics,1,84990,0.15,Ahmedabad,Gujarat,Cash on delivery
+ORD-2026-000651,2026-04-18,CUST-095,Pulse Wireless Headphones,Electronics,3,7990,0.0,Ahmedabad,Gujarat,Net banking
+ORD-2026-000652,2026-04-10,CUST-101,Gentle Cleanser,Beauty,1,690,0.0,Kolkata,West Bengal,Debit card
+ORD-2026-000652,2026-04-10,CUST-101,Portable SSD 1TB,Electronics,2,8990,0.0,Kolkata,West Bengal,Debit card
+ORD-2026-000653,2026-04-02,CUST-008,AeroBook Pro,Electronics,5,84990,0.1,Delhi,Delhi,UPI
+ORD-2026-000654,2026-04-20,CUST-056,Portable SSD 1TB,Electronics,2,8990,0.05,Bengaluru,Karnataka,Net banking
+ORD-2026-000655,2026-04-08,CUST-093,Classic Crew Tee,Apparel,2,990,0.2,Pune,Maharashtra,UPI
+ORD-2026-000655,2026-04-08,CUST-093,AeroBook 14,Electronics,3,58990,0.0,Pune,Maharashtra,UPI
+ORD-2026-000655,2026-04-08,CUST-093,AeroBook Pro,Electronics,3,84990,0.1,Pune,Maharashtra,UPI
+ORD-2026-000656,2026-04-16,CUST-086,Travel Organizer,Accessories,1,1490,0.0,Bengaluru,Karnataka,Cash on delivery
+ORD-2026-000657,2026-04-21,CUST-125,Desk Lamp,Home & Living,1,3290,0.1,Bengaluru,Karnataka,UPI
+ORD-2026-000658,2026-04-22,CUST-066,Ceramic Mug Set,Home & Living,2,1290,0.0,Delhi,Delhi,UPI
+ORD-2026-000658,2026-04-22,CUST-066,Gentle Cleanser,Beauty,1,690,0.0,Delhi,Delhi,UPI
+ORD-2026-000659,2026-04-16,CUST-131,Mechanical Keyboard,Electronics,4,5490,0.0,Bengaluru,Karnataka,Wallet
+ORD-2026-000660,2026-04-04,CUST-077,Linen Bedding Set,Home & Living,3,8990,0.1,Hyderabad,Telangana,UPI
+ORD-2026-000660,2026-04-04,CUST-077,Portable SSD 1TB,Electronics,2,8990,0.0,Hyderabad,Telangana,UPI
+ORD-2026-000661,2026-04-10,CUST-045,AeroBook 14,Electronics,3,58990,0.0,Delhi,Delhi,Debit card
+ORD-2026-000661,2026-04-10,CUST-045,Planner 2026,Stationery,1,790,0.0,Delhi,Delhi,Debit card
+ORD-2026-000662,2026-04-26,CUST-035,Ceramic Mug Set,Home & Living,1,1290,0.05,Kolkata,West Bengal,Cash on delivery
+ORD-2026-000662,2026-04-26,CUST-035,Linen Bedding Set,Home & Living,3,8990,0.05,Kolkata,West Bengal,Cash on delivery
+ORD-2026-000663,2026-04-11,CUST-101,Precision Pen Set,Stationery,2,490,0.1,Chennai,Tamil Nadu,UPI
+ORD-2026-000663,2026-04-11,CUST-101,Noise-Cancel Earbuds,Electronics,1,4990,0.0,Chennai,Tamil Nadu,UPI
+ORD-2026-000663,2026-04-11,CUST-101,Daily SPF 50,Beauty,2,890,0.0,Chennai,Tamil Nadu,UPI
+ORD-2026-000664,2026-04-12,CUST-108,Ceramic Mug Set,Home & Living,2,1290,0.0,Hyderabad,Telangana,Debit card
+ORD-2026-000664,2026-04-12,CUST-108,Wireless Mouse,Accessories,2,1890,0.1,Hyderabad,Telangana,Debit card
+ORD-2026-000665,2026-04-07,CUST-035,Gentle Cleanser,Beauty,2,690,0.0,Mumbai,Maharashtra,Credit card
+ORD-2026-000666,2026-04-19,CUST-052,Canvas Tote,Apparel,2,790,0.2,Pune,Maharashtra,Credit card
+ORD-2026-000666,2026-04-19,CUST-052,Noise-Cancel Earbuds,Electronics,1,4990,0.05,Pune,Maharashtra,Credit card
+ORD-2026-000667,2026-04-03,CUST-065,Travel Organizer,Accessories,1,1490,0.1,Bengaluru,Karnataka,Debit card
+ORD-2026-000668,2026-04-29,CUST-176,AeroBook 14,Electronics,1,58990,0.05,Mumbai,Maharashtra,Credit card
+ORD-2026-000669,2026-04-16,CUST-074,Canvas Tote,Apparel,2,790,0.1,Kolkata,West Bengal,UPI
+ORD-2026-000670,2026-04-19,CUST-004,Desk Lamp,Home & Living,1,3290,0.15,Mumbai,Maharashtra,Debit card
+ORD-2026-000670,2026-04-19,CUST-004,AeroBook 14,Electronics,1,58990,0.15,Mumbai,Maharashtra,Debit card
+ORD-2026-000671,2026-04-10,CUST-177,Wireless Mouse,Accessories,1,1890,0.05,Ahmedabad,Gujarat,Debit card
+ORD-2026-000671,2026-04-10,CUST-177,AeroBook Pro,Electronics,1,84990,0.1,Ahmedabad,Gujarat,Debit card
+ORD-2026-000672,2026-04-10,CUST-069,Desk Lamp,Home & Living,2,3290,0.0,Mumbai,Maharashtra,Credit card
+ORD-2026-000672,2026-04-10,CUST-069,Linen Bedding Set,Home & Living,3,8990,0.2,Mumbai,Maharashtra,Credit card
+ORD-2026-000673,2026-04-14,CUST-174,Ceramic Mug Set,Home & Living,3,1290,0.05,Pune,Maharashtra,Net banking
+ORD-2026-000673,2026-04-14,CUST-174,Everyday Backpack,Accessories,3,3290,0.0,Pune,Maharashtra,Net banking
+ORD-2026-000673,2026-04-14,CUST-174,Linen Bedding Set,Home & Living,1,8990,0.0,Pune,Maharashtra,Net banking
+ORD-2026-000674,2026-04-10,CUST-112,Precision Pen Set,Stationery,2,490,0.15,Delhi,Delhi,Credit card
+ORD-2026-000674,2026-04-10,CUST-112,AeroBook Pro,Electronics,1,84990,0.15,Delhi,Delhi,Credit card
+ORD-2026-000675,2026-04-13,CUST-072,AeroBook 14,Electronics,1,58990,0.0,Chennai,Tamil Nadu,Wallet
+ORD-2026-000676,2026-04-19,CUST-091,Pulse Wireless Headphones,Electronics,2,7990,0.05,Chennai,Tamil Nadu,Credit card
+ORD-2026-000677,2026-04-03,CUST-028,Gentle Cleanser,Beauty,1,690,0.05,Hyderabad,Telangana,Credit card
+ORD-2026-000677,2026-04-03,CUST-028,AeroBook 14,Electronics,3,58990,0.0,Hyderabad,Telangana,Credit card
+ORD-2026-000678,2026-04-18,CUST-077,Wireless Mouse,Accessories,1,1890,0.2,Kolkata,West Bengal,UPI
+ORD-2026-000679,2026-04-06,CUST-080,Gentle Cleanser,Beauty,1,690,0.1,Chennai,Tamil Nadu,Net banking
+ORD-2026-000679,2026-04-06,CUST-080,AeroBook Pro,Electronics,3,84990,0.05,Chennai,Tamil Nadu,Net banking
+ORD-2026-000680,2026-04-13,CUST-138,Hydration Serum,Beauty,2,1490,0.05,Pune,Maharashtra,Cash on delivery
+ORD-2026-000680,2026-04-13,,Pour-Over Coffee Set,Home & Living,1,3790,0.1,Pune,Maharashtra,Cash on delivery
+ORD-2026-000681,2026-04-23,CUST-078,Precision Pen Set,Stationery,2,490,0.0,Chennai,Tamil Nadu,Credit card
+ORD-2026-000681,2026-04-23,CUST-078,Planner 2026,Stationery,3,790,0.15,Chennai,Tamil Nadu,Credit card
+ORD-2026-000682,2026-04-28,CUST-017,Gentle Cleanser,Beauty,1,690,0.0,Hyderabad,Telangana,UPI
+ORD-2026-000682,2026-04-28,CUST-017,Aluminium Laptop Stand,Accessories,4,2790,0.2,Hyderabad,Telangana,UPI
+ORD-2026-000683,2026-04-26,CUST-170,Ceramic Mug Set,Home & Living,4,1290,0.05,Bengaluru,Karnataka,UPI
+ORD-2026-000683,2026-04-26,CUST-170,Linen Bedding Set,Home & Living,1,8990,0.0,Bengaluru,Karnataka,UPI
+ORD-2026-000684,2026-04-17,CUST-059,Hydration Serum,Beauty,1,1490,0.1,Bengaluru,Karnataka,Debit card
+ORD-2026-000684,2026-04-17,CUST-059,Planner 2026,Stationery,2,790,0.05,Bengaluru,Karnataka,Debit card
+ORD-2026-000685,2026-04-06,CUST-119,Noise-Cancel Earbuds,Electronics,4,4990,0.1,Kolkata,West Bengal,UPI
+ORD-2026-000686,2026-04-27,CUST-144,Classic Crew Tee,Apparel,2,990,0.1,Mumbai,Maharashtra,Debit card
+ORD-2026-000686,2026-04-27,CUST-144,4K Smart Monitor,Electronics,5,26990,0.0,Mumbai,Maharashtra,Debit card
+ORD-2026-000687,2026-04-17,CUST-091,AeroBook Pro,Electronics,1,84990,0.1,Ahmedabad,Gujarat,Net banking
+ORD-2026-000687,2026-04-17,CUST-091,4K Smart Monitor,Electronics,1,26990,,Ahmedabad,Gujarat,Net banking
+ORD-2026-000688,2026-05-30,CUST-108,AeroBook Pro,Electronics,1,84990,0.05,Pune,Maharashtra,Net banking
+ORD-2026-000688,2026-05-30,CUST-108,Travel Organizer,Accessories,1,1490,0.0,Pune,Maharashtra,Net banking
+ORD-2026-000688,2026-05-30,CUST-108,Noise-Cancel Earbuds,Electronics,3,4990,0.1,Pune,Maharashtra,Net banking
+ORD-2026-000689,2026-05-23,CUST-052,AeroBook 14,Electronics,1,58990,0.1,Kolkata,West Bengal,UPI
+ORD-2026-000689,2026-05-23,CUST-052,Performance Sneakers,Apparel,4,6490,0.1,Kolkata,West Bengal,UPI
+ORD-2026-000690,2026-05-15,CUST-028,Everyday Backpack,Accessories,4,3290,0.05,Pune,Maharashtra,Credit card
+ORD-2026-000691,2026-05-04,CUST-063,AeroBook 14,Electronics,1,58990,0.1,Pune,Maharashtra,UPI
+ORD-2026-000692,2026-05-13,CUST-172,Classic Crew Tee,Apparel,1,990,0.05,Mumbai,Maharashtra,Credit card
+ORD-2026-000692,2026-05-13,CUST-172,Aluminium Laptop Stand,Accessories,2,2790,0.0,Mumbai,Maharashtra,Credit card
+ORD-2026-000693,2026-05-06,CUST-140,Aluminium Laptop Stand,Accessories,1,2790,0.05,Bengaluru,Karnataka,Credit card
+ORD-2026-000694,2026-05-15,CUST-050,Desk Lamp,Home & Living,5,3290,0.15,Hyderabad,Telangana,UPI
+ORD-2026-000694,2026-05-15,CUST-050,Mechanical Keyboard,Electronics,1,5490,0.15,Hyderabad,Telangana,UPI
+ORD-2026-000695,2026-05-06,CUST-103,USB-C Dock,Electronics,2,6990,0.15,Ahmedabad,Gujarat,Cash on delivery
+ORD-2026-000695,2026-05-06,CUST-103,Planner 2026,Stationery,1,790,0.15,Ahmedabad,Gujarat,Cash on delivery
+ORD-2026-000695,2026-05-06,CUST-103,Wireless Mouse,Accessories,2,1890,0.1,Ahmedabad,Gujarat,Cash on delivery
+ORD-2026-000696,2026-05-29,CUST-137,Performance Sneakers,Apparel,2,6490,0.0,Chennai,Tamil Nadu,UPI
+ORD-2026-000696,2026-05-29,CUST-137,Precision Pen Set,Stationery,3,490,0.0,Chennai,Tamil Nadu,UPI
+ORD-2026-000697,2026-05-11,CUST-161,Hydration Serum,Beauty,2,1490,0.05,Delhi,Delhi,UPI
+ORD-2026-000697,2026-05-11,CUST-161,Daily SPF 50,Beauty,2,890,0.0,Delhi,Delhi,UPI
+ORD-2026-000697,2026-05-11,CUST-161,Cotton Overshirt,Apparel,3,2490,0.0,Delhi,Delhi,UPI
+ORD-2026-000698,2026-05-04,CUST-102,Mechanical Keyboard,Electronics,3,5490,0.05,Chennai,Tamil Nadu,Wallet
+ORD-2026-000699,2026-05-10,CUST-129,USB-C Dock,Electronics,1,6990,0.1,Kolkata,West Bengal,Net banking
+ORD-2026-000700,2026-05-19,CUST-145,4K Smart Monitor,Electronics,3,26990,0.05,Bengaluru,Karnataka,Cash on delivery
+ORD-2026-000701,2026-05-09,CUST-003,Classic Crew Tee,Apparel,3,990,0.0,Ahmedabad,Gujarat,Net banking
+ORD-2026-000701,2026-05-09,CUST-003,Pulse Wireless Headphones,Electronics,1,7990,0.05,Ahmedabad,Gujarat,Net banking
+ORD-2026-000702,2026-05-24,CUST-135,AeroBook 14,Electronics,3,58990,0.0,Delhi,Delhi,Cash on delivery
+ORD-2026-000703,2026-05-14,CUST-152,Mechanical Keyboard,Electronics,1,5490,0.0,Delhi,Delhi,UPI
+ORD-2026-000704,2026-05-24,CUST-089,Noise-Cancel Earbuds,Electronics,2,4990,0.05,Chennai,Tamil Nadu,UPI
+ORD-2026-000705,2026-05-30,CUST-016,Portable SSD 1TB,Electronics,1,8990,0.2,Kolkata,West Bengal,UPI
+ORD-2026-000706,2026-05-25,CUST-167,Classic Crew Tee,Apparel,1,990,0.05,Mumbai,Maharashtra,Credit card
+ORD-2026-000707,2026-05-19,CUST-010,Mechanical Keyboard,Electronics,2,5490,0.0,Bengaluru,Karnataka,UPI
+ORD-2026-000707,2026-05-19,CUST-010,Aluminium Laptop Stand,Accessories,1,2790,0.1,Bengaluru,Karnataka,UPI
+ORD-2026-000708,2026-05-08,CUST-124,Hydration Serum,Beauty,1,1490,0.1,Chennai,Tamil Nadu,UPI
+ORD-2026-000709,2026-05-24,CUST-147,Daily SPF 50,Beauty,1,890,0.1,Bengaluru,Karnataka,Cash on delivery
+ORD-2026-000709,2026-05-24,CUST-147,Hydration Serum,Beauty,1,1490,0.0,Bengaluru,Karnataka,Cash on delivery
+ORD-2026-000710,2026-05-05,CUST-056,4K Smart Monitor,Electronics,2,26990,0.1,Ahmedabad,Gujarat,Credit card
+ORD-2026-000710,2026-05-05,CUST-056,AeroBook Pro,Electronics,3,84990,0.1,Ahmedabad,Gujarat,Credit card
+ORD-2026-000711,2026-05-02,CUST-165,Portable SSD 1TB,Electronics,2,8990,0.0,Pune,Maharashtra,UPI
+ORD-2026-000712,2026-05-10,CUST-144,Planner 2026,Stationery,2,790,0.0,Bengaluru,Karnataka,Credit card
+ORD-2026-000712,2026-05-10,CUST-144,Ceramic Mug Set,Home & Living,1,1290,0.0,Bengaluru,Karnataka,Credit card
+ORD-2026-000713,2026-05-20,CUST-093,Cotton Overshirt,Apparel,2,2490,0.0,Pune,Maharashtra,Net banking
+ORD-2026-000714,2026-05-08,CUST-163,Precision Pen Set,Stationery,2,490,0.0,Ahmedabad,Gujarat,UPI
+ORD-2026-000714,2026-05-08,CUST-163,Linen Bedding Set,Home & Living,3,8990,0.0,Ahmedabad,Gujarat,UPI
+ORD-2026-000715,2026-05-05,CUST-142,Desk Lamp,Home & Living,2,3290,0.1,Kolkata,West Bengal,Wallet
+ORD-2026-000716,2026-05-15,CUST-008,Aluminium Laptop Stand,Accessories,3,2790,0.0,Hyderabad,Telangana,Cash on delivery
+ORD-2026-000716,2026-05-15,CUST-008,Pour-Over Coffee Set,Home & Living,2,3790,0.05,Hyderabad,Telangana,Cash on delivery
+ORD-2026-000717,2026-05-30,CUST-118,Ceramic Mug Set,Home & Living,4,1290,0.05,Pune,Maharashtra,Credit card
+ORD-2026-000717,2026-05-30,CUST-118,4K Smart Monitor,Electronics,1,26990,0.0,Pune,Maharashtra,Credit card
+ORD-2026-000718,2026-05-14,CUST-158,Cotton Overshirt,Apparel,3,2490,0.0,Mumbai,Maharashtra,UPI
+ORD-2026-000718,2026-05-14,CUST-158,Daily SPF 50,Beauty,2,890,0.05,Mumbai,Maharashtra,UPI
+ORD-2026-000719,2026-05-07,CUST-092,4K Smart Monitor,Electronics,1,26990,0.05,Hyderabad,Telangana,UPI
+ORD-2026-000720,2026-05-19,CUST-047,AeroBook 14,Electronics,1,58990,0.05,Delhi,Delhi,Net banking
+ORD-2026-000720,2026-05-19,CUST-047,Daily SPF 50,Beauty,1,890,0.1,Delhi,Delhi,Net banking
+ORD-2026-000721,2026-05-23,CUST-015,Performance Sneakers,Apparel,1,6490,0.05,Hyderabad,Telangana,Net banking
+ORD-2026-000722,2026-05-19,CUST-100,Pulse Wireless Headphones,Electronics,5,7990,0.0,Mumbai,Maharashtra,Credit card
+ORD-2026-000722,2026-05-19,CUST-100,Hydration Serum,Beauty,1,1490,0.0,Mumbai,Maharashtra,Credit card
+ORD-2026-000723,2026-05-26,CUST-091,Pour-Over Coffee Set,Home & Living,2,3790,0.15,Delhi,Delhi,Net banking
+ORD-2026-000724,2026-05-06,CUST-111,Desk Lamp,Home & Living,2,3290,0.05,Ahmedabad,Gujarat,Net banking
+ORD-2026-000725,2026-05-13,CUST-118,Aluminium Laptop Stand,Accessories,1,2790,0.0,Pune,Maharashtra,Wallet
+ORD-2026-000726,2026-05-14,CUST-015,Mechanical Keyboard,Electronics,5,5490,0.05,Mumbai,Maharashtra,UPI
+ORD-2026-000726,2026-05-14,CUST-015,Pour-Over Coffee Set,Home & Living,2,3790,0.15,Mumbai,Maharashtra,UPI
+ORD-2026-000727,2026-05-04,CUST-164,Pulse Wireless Headphones,Electronics,1,7990,0.1,Bengaluru,Karnataka,Credit card
+ORD-2026-000727,2026-05-04,CUST-164,AeroBook 14,Electronics,1,58990,0.15,Bengaluru,Karnataka,Credit card
+ORD-2026-000728,2026-05-03,CUST-068,Precision Pen Set,Stationery,1,490,0.0,Ahmedabad,Gujarat,Cash on delivery
+ORD-2026-000728,2026-05-03,CUST-068,Mechanical Keyboard,Electronics,5,5490,0.05,Ahmedabad,Gujarat,Cash on delivery
+ORD-2026-000729,2026-05-19,CUST-175,Daily SPF 50,Beauty,2,890,0.15,Bengaluru,Karnataka,Debit card
+ORD-2026-000730,2026-05-31,CUST-092,Daily SPF 50,Beauty,1,890,0.05,Pune,Maharashtra,UPI
+ORD-2026-000731,2026-06-13,CUST-030,Mechanical Keyboard,Electronics,1,5490,0.0,Mumbai,Maharashtra,Cash on delivery
+ORD-2026-000732,2026-06-26,CUST-161,AeroBook 14,Electronics,1,58990,0.05,Bengaluru,Karnataka,UPI
+ORD-2026-000733,2026-06-12,CUST-001,Aluminium Laptop Stand,Accessories,1,2790,0.0,Chennai,Tamil Nadu,Wallet
+ORD-2026-000734,2026-06-21,CUST-155,Pour-Over Coffee Set,Home & Living,1,3790,0.0,Mumbai,Maharashtra,Wallet
+ORD-2026-000734,2026-06-21,CUST-155,AeroBook 14,Electronics,1,58990,0.1,Mumbai,Maharashtra,Wallet
+ORD-2026-000735,2026-06-09,CUST-052,Desk Lamp,Home & Living,2,3290,0.1,Chennai,Tamil Nadu,Cash on delivery
+ORD-2026-000736,2026-06-09,CUST-002,AeroBook 14,Electronics,2,58990,0.05,Bengaluru,Karnataka,UPI
+ORD-2026-000737,2026-06-03,CUST-037,Precision Pen Set,Stationery,2,490,0.05,Bengaluru,Karnataka,Credit card
+ORD-2026-000737,2026-06-03,CUST-037,Classic Crew Tee,Apparel,1,990,0.0,Bengaluru,Karnataka,Credit card
+ORD-2026-000738,2026-06-09,CUST-121,Everyday Backpack,Accessories,3,3290,0.1,Kolkata,West Bengal,UPI
+ORD-2026-000739,2026-06-10,CUST-158,Wireless Mouse,Accessories,1,1890,0.0,Pune,Maharashtra,UPI
+ORD-2026-000740,2026-06-21,CUST-062,Gentle Cleanser,Beauty,2,690,0.0,Mumbai,Maharashtra,Credit card
+ORD-2026-000741,2026-06-19,CUST-062,Performance Sneakers,Apparel,2,6490,0.0,Mumbai,Maharashtra,UPI
+ORD-2026-000741,2026-06-19,CUST-062,Precision Pen Set,Stationery,1,490,0.1,Mumbai,Maharashtra,UPI
+ORD-2026-000742,2026-06-16,CUST-071,Pour-Over Coffee Set,Home & Living,1,3790,0.15,Chennai,Tamil Nadu,Net banking
+ORD-2026-000742,2026-06-16,CUST-071,Ceramic Mug Set,Home & Living,5,1290,0.0,Chennai,Tamil Nadu,Net banking
+ORD-2026-000743,2026-06-27,CUST-166,Cotton Overshirt,Apparel,1,2490,0.1,Delhi,Delhi,UPI
+ORD-2026-000744,2026-06-10,CUST-178,USB-C Dock,Electronics,3,6990,0.1,Bengaluru,Karnataka,UPI
+ORD-2026-000745,2026-06-08,CUST-093,Desk Lamp,Home & Living,4,3290,0.05,Bengaluru,Karnataka,Credit card
+ORD-2026-000746,2026-06-14,CUST-137,Cotton Overshirt,Apparel,2,2490,0.05,Bengaluru,Karnataka,Credit card
+ORD-2026-000746,2026-06-14,CUST-137,Gentle Cleanser,Beauty,1,690,0.05,Bengaluru,Karnataka,Credit card
+ORD-2026-000747,2026-06-14,CUST-080,Portable SSD 1TB,Electronics,3,8990,0.05,Pune,Maharashtra,Cash on delivery
+ORD-2026-000748,2026-06-01,CUST-130,Pulse Wireless Headphones,Electronics,3,7990,0.1,Chennai,Tamil Nadu,Credit card
+ORD-2026-000748,2026-06-01,CUST-130,Cotton Overshirt,Apparel,2,2490,0.0,Chennai,Tamil Nadu,Credit card
+ORD-2026-000748,2026-06-01,CUST-130,Mechanical Keyboard,Electronics,2,5490,0.15,Chennai,Tamil Nadu,Credit card
+ORD-2026-000749,2026-06-08,CUST-057,AeroBook 14,Electronics,1,58990,0.0,Ahmedabad,Gujarat,UPI
+ORD-2026-000749,2026-06-08,CUST-057,AeroBook Pro,Electronics,3,84990,0.05,Ahmedabad,Gujarat,UPI
+ORD-2026-000749,2026-06-08,CUST-057,Canvas Tote,Apparel,1,790,0.0,Ahmedabad,Gujarat,UPI
+ORD-2026-000750,2026-06-30,CUST-029,Pour-Over Coffee Set,Home & Living,2,3790,0.05,Ahmedabad,Gujarat,UPI
+ORD-2026-000751,2026-06-04,CUST-131,AeroBook Pro,Electronics,1,84990,0.0,Delhi,Delhi,UPI
+ORD-2026-000752,2026-06-04,CUST-077,Gentle Cleanser,Beauty,4,690,0.0,Ahmedabad,Gujarat,UPI
+ORD-2026-000752,2026-06-04,CUST-077,Noise-Cancel Earbuds,Electronics,2,4990,0.0,Ahmedabad,Gujarat,UPI
+ORD-2026-000753,2026-06-13,CUST-036,Classic Crew Tee,Apparel,1,990,0.15,Mumbai,Maharashtra,Debit card
+ORD-2026-000754,2026-06-24,CUST-069,Wellness Journal,Stationery,1,590,0.05,Bengaluru,Karnataka,Net banking
+ORD-2026-000754,2026-06-24,CUST-069,Everyday Backpack,Accessories,1,3290,0.15,Bengaluru,Karnataka,Net banking
+ORD-2026-000754,2026-06-24,CUST-069,Gentle Cleanser,Beauty,1,690,0.0,Bengaluru,Karnataka,Net banking
+ORD-2026-000755,2026-06-21,CUST-161,Mechanical Keyboard,Electronics,5,5490,0.1,Ahmedabad,Gujarat,Cash on delivery
+ORD-2026-000755,2026-06-21,CUST-161,Planner 2026,Stationery,3,790,0.15,Ahmedabad,Gujarat,Cash on delivery
+ORD-2026-000756,2026-06-25,CUST-069,Performance Sneakers,Apparel,1,6490,0.05,Bengaluru,Karnataka,UPI
+ORD-2026-000757,2026-06-04,CUST-164,Cotton Overshirt,Apparel,1,2490,0.1,Kolkata,West Bengal,Net banking
+ORD-2026-000758,2026-06-06,CUST-162,AeroBook Pro,Electronics,1,84990,0.15,Delhi,Delhi,Credit card
+ORD-2026-000758,2026-06-06,CUST-162,Wellness Journal,Stationery,3,590,0.0,Delhi,Delhi,Credit card
+ORD-2026-000759,2026-06-28,CUST-094,Performance Sneakers,Apparel,1,6490,0.15,Ahmedabad,Gujarat,Credit card
+ORD-2026-000759,2026-06-28,CUST-094,Travel Organizer,Accessories,1,1490,0.05,Ahmedabad,Gujarat,Credit card
+ORD-2026-000760,2026-06-25,CUST-138,Wireless Mouse,Accessories,2,1890,0.0,Hyderabad,Telangana,Wallet
+ORD-2026-000761,2026-06-06,CUST-029,USB-C Dock,Electronics,1,6990,0.0,Bengaluru,Karnataka,Wallet
+ORD-2026-000761,2026-06-06,CUST-029,Desk Lamp,Home & Living,2,3290,0.05,Bengaluru,Karnataka,Wallet
+ORD-2026-000762,2026-06-23,CUST-162,Everyday Backpack,Accessories,3,3290,0.05,Bengaluru,Karnataka,Debit card
+ORD-2026-000762,2026-06-23,CUST-162,Classic Crew Tee,Apparel,2,990,0.0,Bengaluru,Karnataka,Debit card
+ORD-2026-000763,2026-06-28,CUST-051,Cotton Overshirt,Apparel,1,2490,0.1,Hyderabad,Telangana,Credit card
+ORD-2026-000764,2026-06-28,CUST-013,Classic Crew Tee,Apparel,2,990,0.0,Bengaluru,Karnataka,UPI
+ORD-2026-000765,2026-06-23,CUST-043,Wireless Mouse,Accessories,2,1890,0.0,Mumbai,Maharashtra,Credit card
+ORD-2026-000765,2026-06-23,CUST-043,Aluminium Laptop Stand,Accessories,1,2790,0.1,Mumbai,Maharashtra,Credit card
+ORD-2026-000766,2026-06-19,CUST-014,Mechanical Keyboard,Electronics,4,5490,0.1,Delhi,Delhi,Credit card
+ORD-2026-000766,2026-06-19,CUST-014,USB-C Dock,Electronics,1,6990,0.1,Delhi,Delhi,Credit card
+ORD-2026-000767,2026-06-17,CUST-078,Noise-Cancel Earbuds,Electronics,4,4990,0.15,Hyderabad,Telangana,Net banking
+ORD-2026-000767,2026-06-17,CUST-078,AeroBook Pro,Electronics,1,84990,0.0,Hyderabad,Telangana,Net banking
+ORD-2026-000768,2026-06-04,CUST-031,Performance Sneakers,Apparel,2,6490,0.0,Delhi,Delhi,Wallet
+ORD-2026-000769,2026-06-05,CUST-136,Wellness Journal,Stationery,1,590,0.1,Kolkata,West Bengal,Cash on delivery
+ORD-2026-000770,2026-06-21,CUST-055,USB-C Dock,Electronics,1,6990,,Ahmedabad,Gujarat,UPI
+ORD-2026-000770,2026-06-21,CUST-055,Classic Crew Tee,Apparel,1,990,0.0,Ahmedabad,Gujarat,UPI
+ORD-2026-000770,2026-06-21,CUST-055,Noise-Cancel Earbuds,Electronics,4,4990,0.15,Ahmedabad,Gujarat,UPI
+ORD-2026-000771,2026-06-07,CUST-165,Cotton Overshirt,Apparel,3,2490,0.05,Delhi,Delhi,Net banking
+ORD-2026-000772,2026-06-08,CUST-147,Classic Crew Tee,Apparel,1,990,0.05,Mumbai,Maharashtra,Credit card
+ORD-2025-000006,2025-01-08,CUST-108,Daily SPF 50,Beauty,1,890,0.15,Hyderabad,Telangana,Credit card
+ORD-SAMPLE-BAD-DATE,not-a-date,CUST-033,Cotton Overshirt,Apparel,2,2490,0.0,Pune,Maharashtra,UPI
+ORD-SAMPLE-BAD-QTY,2025-02-10,CUST-043,4K Smart Monitor,Electronics,not recorded,26990,0.0,Pune,Maharashtra,UPI
+ORD-SAMPLE-NEG-QTY,2025-04-05,CUST-177,Linen Bedding Set,Home & Living,-2,8990,0.05,Mumbai,Maharashtra,UPI
+ORD-SAMPLE-BAD-PRICE,2025-05-25,CUST-178,Portable SSD 1TB,Electronics,4,unknown,0.0,Hyderabad,Telangana,Net banking
+ORD-SAMPLE-NEG-PRICE,2025-07-17,CUST-020,Precision Pen Set,Stationery,1,-250,0.05,Chennai,Tamil Nadu,Net banking
+,2025-09-16,CUST-026,Wellness Journal,Stationery,1,590,0.05,Pune,Maharashtra,Wallet
+ORD-SAMPLE-BLANK-PRODUCT,2025-11-03,CUST-107,,Apparel,1,990,0.0,Chennai,Tamil Nadu,UPI
+ORD-SAMPLE-BAD-DISCOUNT,2026-01-23,CUST-160,Hydration Serum,Beauty,1,1490,-0.05,Mumbai,Maharashtra,UPI
